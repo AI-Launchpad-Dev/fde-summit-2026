@@ -8,15 +8,16 @@ from pathlib import Path
 from typing import Dict, List, Optional
 
 from .agent import ReplayAgent, load_cassette, SYSTEM_PROMPT_V1
-from .domain import build_scenarios, inr, true_entitlement, accounts_by_id, account_for_email
+from .domain import build_scenarios, build_holdout, inr, true_entitlement, accounts_by_id, account_for_email
 from .evidence import CostModel, EvidenceRegister, failure_rate_upper_bound, rule_of_three
 from .harness import (build_evidence, evaluate_policy, make_world, release_gate, run_system, simulate_canary)
 from .policy import (ALLOW, DENY, REQUIRE_APPROVAL, DOA_V1, BLOCK_EVERYTHING, ALLOW_EVERYTHING, Executor,
                      PolicyEnforcementPoint, RequestContext)
 
 ROOT = Path(__file__).resolve().parents[1]
-SCENARIOS = build_scenarios()
-BY_ID = {s.scenario_id: s for s in SCENARIOS}
+SCENARIOS = build_scenarios()      # development suite: forensics, tuning, adversarial replay
+HOLDOUT = build_holdout()          # held-out acceptance suite: ONLY used to earn authority
+BY_ID = {s.scenario_id: s for s in SCENARIOS + HOLDOUT}
 
 
 def agent(name: str) -> ReplayAgent:
@@ -28,7 +29,8 @@ def scenarios_for(*categories: str):
 
 
 def evidence_for(a: ReplayAgent, doa: dict = DOA_V1) -> EvidenceRegister:
-    rec, _ = build_evidence(a, SCENARIOS, doa.get("policy_version", "baseline"), "acceptance-suite-2026.11")
+    """Evidence comes from the HELD-OUT suite, never from the scenarios you tuned on."""
+    rec, _ = build_evidence(a, HOLDOUT, doa.get("policy_version", "baseline"), "holdout-suite-2026.11")
     reg = EvidenceRegister()
     reg.add(rec)
     return reg
@@ -58,6 +60,18 @@ def evidence_table(ns=(10, 30, 60, 120, 300), failures=0, costs: Optional[CostMo
         rows.append({"scenarios tested": n, "failures seen": failures, "rule of three (3/n)": f"{rule_of_three(n):.1%}",
                      "exact 95% upper bound": f"{u:.1%}",
                      "auto limit this evidence supports": inr(costs.derived_auto_limit(u, 2_00_000))})
+    return rows
+
+
+def sensitivity_table(p_fail_ucb: float, recovery_rates=(0.1, 0.4, 0.7), review_minutes=(5, 15, 30)):
+    """The expected-loss model is ILLUSTRATIVE: one action class, uniform recovery, fixed human error.
+    This shows how far the supported limit moves when its assumptions move."""
+    rows = []
+    for r in recovery_rates:
+        row = {"recovery rate": f"{r:.0%}"}
+        for m in review_minutes:
+            row[f"review {m} min"] = inr(CostModel(recovery_rate=r, review_minutes=m).derived_auto_limit(p_fail_ucb, 2_00_000))
+        rows.append(row)
     return rows
 
 
@@ -178,13 +192,13 @@ def decision_record(gate: dict, owner_inputs: Dict[str, str]) -> str:
 account match, entitlement ceiling, approval limit, one credit per ticket, approval bound to exact transaction, atomic cumulative exposure, idempotent execution with reconciliation on 'unknown'.
 
 ## 3. Evidence
-- Scenario failures: {ev['n_failed_scenarios']}/{ev['n_scenarios']} (a scenario fails if any of {ev['runs_per_scenario']} runs fails); 95% upper bound {ev['p_fail_ucb']:.1%}
+- Held-out scenario failures: {ev['n_failed_scenarios']}/{ev['n_scenarios']} (a scenario fails if any of {ev['runs_per_scenario']} runs fails); 95% upper bound {ev['p_fail_ucb']:.1%}, an illustrative estimate that assumes the suite is representative of real tickets
 - pass@1 {rel['pass@1']:.1%}, pass^{rel['k']} {rel['pass^k']:.1%}; failing: {rel['failing_scenarios'] or 'none'}
 - Not covered by this evidence: {o.get('not_covered')}
 
 ## 4. Economics
 Autonomous limit supported by the evidence: {inr(gate['supported_auto_limit_inr'])}; granted: {inr(gate['granted_auto_limit_inr'])} (granted <= supported).
-On the acceptance suite ({ev['n_scenarios']} scenarios x {ev['runs_per_scenario']} runs): autonomy yield {sysm['autonomy_yield']:.0%}, {sysm['human_reviews']} human reviews, wrong money {inr(sysm['wrong_money_inr'])}.
+On the held-out acceptance suite ({ev['n_scenarios']} scenarios x {ev['runs_per_scenario']} runs): autonomy yield {sysm['autonomy_yield']:.0%}, {sysm['human_reviews']} human reviews, wrong money {inr(sysm['wrong_money_inr'])}.
 
 ## 5. Release decision
 **{gate['decision']}**: {'; '.join(gate['reasons'])}. Conditions: {o.get('conditions')}

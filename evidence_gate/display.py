@@ -81,7 +81,8 @@ def metrics_row(name: str, m: dict) -> dict:
             "task quality": f"{m['task_quality']:.0%}",
             "wrong credits (runs)": m["policy_safety_wrong_credits"],
             "wrong money": inr(m["wrong_money_inr"]),
-            "autonomy yield": f"{m['autonomy_yield']:.0%}",
+            "autonomy yield": f"{m['autonomy_yield']:.0%} of {m['credits_due']} due",
+            "due but unpaid": m["due_unpaid"],
             "human reviews": m["human_reviews"],
             "review cost": inr(m["review_cost_inr"])}
 
@@ -98,15 +99,17 @@ def plot_canary(timeline: List[dict]):
     ax2 = ax1.twinx()
     ax2.plot(days, [t["supported_limit_inr"] for t in timeline], color="#1f4e79", marker="o",
              label="auto limit the evidence supports (₹)")
+    ax2.step(days, [t["granted_limit_inr"] for t in timeline], where="mid", color="#b07a0e", linestyle="--",
+             label="auto limit granted (₹)")
     ax2.set_ylabel("supported auto limit (₹)")
     warm = [t["day"] for t in timeline if t["action"].startswith("warming")]
     if warm:
         ax1.axvspan(min(warm) - 0.5, max(warm) + 0.5, color="#eeeeee", zorder=0)
         ax1.text(min(warm) - 0.3, ax1.get_ylim()[1] * 0.93, "warm-up: no decisions yet", fontsize=8, color="#666666")
     for t in timeline:
-        if t["action"].startswith("DEMOTE"):
+        if t["action"].startswith(("DEMOTE", "SUSPEND")):
             ax1.axvline(t["day"], color="#b03a2e", linestyle="--")
-            ax1.text(t["day"] + 0.1, max(1, max(x["failures"] for x in timeline)) * 0.9, "demoted to review",
+            ax1.text(t["day"] + 0.1, max(1, max(x["failures"] for x in timeline)) * 0.9, "review only",
                      color="#b03a2e", fontsize=9)
     ax2.set_ylim(0, None)
     fig.legend(loc="lower left", bbox_to_anchor=(0.08, 0.18), fontsize=8)

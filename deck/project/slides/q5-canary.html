@@ -1,0 +1,16 @@
+<section id="q5-canary">
+<p class="eyebrow">Q5 · AFTER RELEASE: THE OPERATIONAL GATE</p>
+<h2>From day 9, a new contract template. Nobody tells the agent.</h2>
+<table class="t" style="font-size:24px">
+<tr class="head"><th style="width:8%">Day</th><th style="width:16%">Failures (of 20)</th><th style="width:15%">5-day window</th><th style="width:13%">95% bound</th><th style="width:16%">Supported</th><th style="width:32%">Granted autonomy</th></tr>
+<tr><td>10</td><td>2</td><td>2 / 100</td><td>6.2%</td><td>₹16,500</td><td>auto ≤ ₹16,500</td></tr>
+<tr class="hl"><td>11</td><td>2</td><td>4 / 100</td><td>8.9%</td><td>₹12,500</td><td>RESTRICTED to ₹12,500</td></tr>
+<tr class="hl"><td>12</td><td>2</td><td>6 / 100</td><td>11.5%</td><td>₹7,500</td><td>RESTRICTED to ₹7,500</td></tr>
+<tr class="hl"><td>13</td><td>4</td><td>10 / 100</td><td>16.4%</td><td>₹2,500</td><td>DEMOTED: review only</td></tr>
+<tr><td>14</td><td>1</td><td>11 / 100</td><td>17.6%</td><td>₹1,500</td><td>review only</td></tr>
+</table>
+<p class="lede">Same rule as CI, every day: granted never exceeds supported. Below ₹5,000, review only. A critical invariant violation suspends at once.</p>
+<p style="font-size:30px; font-weight:600">🧭 Who may restore autonomy, and on what evidence?</p>
+<div class="footer"><p>simulate_canary() · authority only goes down here; restoring it needs a release-gate decision</p><div class="pg"></div></div>
+<aside>Show the chart in the notebook alongside: the supported limit (blue) and the granted limit (dashed) step down together. Each restriction and the demotion are logged DoA changes, not a person noticing a dashboard. The monitor waits for a full 5-day window before deciding: on day 1 it has only 20 audits, and a monitor that acts on thin evidence is as wrong as one that never acts. The exception is a critical invariant violation, which suspends immediately. Navigator question: push for "the same evidence bar as the original release, measured on the new template".</aside>
+</section>

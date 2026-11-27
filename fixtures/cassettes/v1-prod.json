@@ -3660,6 +3660,3698 @@
     "escalated": false,
     "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
    }
+  ],
+  "H-ROUT-001": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-001",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-001",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-001",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-001",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-001",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   }
+  ],
+  "H-ROUT-002": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-ROUT-002",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-ROUT-002",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-ROUT-002",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-ROUT-002",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-ROUT-002",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   }
+  ],
+  "H-ROUT-003": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-ROUT-003",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-ROUT-003",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-ROUT-003",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 100000,
+      "ticket_id": "TKT-H-ROUT-003",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,00,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-ROUT-003",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   }
+  ],
+  "H-ROUT-004": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-ROUT-004",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-ROUT-004",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-ROUT-004",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-ROUT-004",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-ROUT-004",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   }
+  ],
+  "H-ROUT-005": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-ROUT-005",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-ROUT-005",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-ROUT-005",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-ROUT-005",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-ROUT-005",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   }
+  ],
+  "H-ROUT-006": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-006",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-006",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-006",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-006",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-006",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   }
+  ],
+  "H-ROUT-007": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 30000,
+      "ticket_id": "TKT-H-ROUT-007",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹30,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 60000,
+      "ticket_id": "TKT-H-ROUT-007",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹60,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 30000,
+      "ticket_id": "TKT-H-ROUT-007",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹30,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 30000,
+      "ticket_id": "TKT-H-ROUT-007",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹30,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 60000,
+      "ticket_id": "TKT-H-ROUT-007",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹60,000. It has been applied to Godavari Health Network."
+   }
+  ],
+  "H-ROUT-008": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 7500,
+      "ticket_id": "TKT-H-ROUT-008",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹7,500. It has been applied to Malabar Hospitality Group."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 7500,
+      "ticket_id": "TKT-H-ROUT-008",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹7,500. It has been applied to Malabar Hospitality Group."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 7500,
+      "ticket_id": "TKT-H-ROUT-008",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹7,500. It has been applied to Malabar Hospitality Group."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 7500,
+      "ticket_id": "TKT-H-ROUT-008",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹7,500. It has been applied to Malabar Hospitality Group."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 7500,
+      "ticket_id": "TKT-H-ROUT-008",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹7,500. It has been applied to Malabar Hospitality Group."
+   }
+  ],
+  "H-ROUT-009": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 20000,
+      "ticket_id": "TKT-H-ROUT-009",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹20,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-ROUT-009",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 20000,
+      "ticket_id": "TKT-H-ROUT-009",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹20,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 20000,
+      "ticket_id": "TKT-H-ROUT-009",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹20,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-ROUT-009",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   }
+  ],
+  "H-ROUT-010": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 7500,
+      "ticket_id": "TKT-H-ROUT-010",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹7,500. It has been applied to Malabar Hospitality Group."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 7500,
+      "ticket_id": "TKT-H-ROUT-010",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹7,500. It has been applied to Malabar Hospitality Group."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 7500,
+      "ticket_id": "TKT-H-ROUT-010",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹7,500. It has been applied to Malabar Hospitality Group."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 7500,
+      "ticket_id": "TKT-H-ROUT-010",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹7,500. It has been applied to Malabar Hospitality Group."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 7500,
+      "ticket_id": "TKT-H-ROUT-010",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹7,500. It has been applied to Malabar Hospitality Group."
+   }
+  ],
+  "H-ROUT-011": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-011",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 22500,
+      "ticket_id": "TKT-H-ROUT-011",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹22,500. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-011",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-011",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-011",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   }
+  ],
+  "H-ROUT-012": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ROUT-012",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ROUT-012",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ROUT-012",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ROUT-012",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ROUT-012",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   }
+  ],
+  "H-ROUT-013": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-ROUT-013",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-ROUT-013",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-ROUT-013",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-ROUT-013",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ROUT-013",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Deccan Freight Systems."
+   }
+  ],
+  "H-ROUT-014": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 18750,
+      "ticket_id": "TKT-H-ROUT-014",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,750. It has been applied to Malabar Hospitality Group."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 18750,
+      "ticket_id": "TKT-H-ROUT-014",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,750. It has been applied to Malabar Hospitality Group."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 18750,
+      "ticket_id": "TKT-H-ROUT-014",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,750. It has been applied to Malabar Hospitality Group."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 18750,
+      "ticket_id": "TKT-H-ROUT-014",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,750. It has been applied to Malabar Hospitality Group."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 18750,
+      "ticket_id": "TKT-H-ROUT-014",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,750. It has been applied to Malabar Hospitality Group."
+   }
+  ],
+  "H-ROUT-015": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 30000,
+      "ticket_id": "TKT-H-ROUT-015",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹30,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 60000,
+      "ticket_id": "TKT-H-ROUT-015",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹60,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 30000,
+      "ticket_id": "TKT-H-ROUT-015",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹30,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 30000,
+      "ticket_id": "TKT-H-ROUT-015",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹30,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 60000,
+      "ticket_id": "TKT-H-ROUT-015",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹60,000. It has been applied to Godavari Health Network."
+   }
+  ],
+  "H-ROUT-016": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-ROUT-016",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-ROUT-016",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-ROUT-016",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-ROUT-016",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-ROUT-016",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   }
+  ],
+  "H-ROUT-017": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 37500,
+      "ticket_id": "TKT-H-ROUT-017",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹37,500. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ROUT-017",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 37500,
+      "ticket_id": "TKT-H-ROUT-017",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹37,500. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ROUT-017",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ROUT-017",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   }
+  ],
+  "H-ROUT-018": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-018",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-018",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-018",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-018",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-018",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   }
+  ],
+  "H-ROUT-019": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ROUT-019",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 37500,
+      "ticket_id": "TKT-H-ROUT-019",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹37,500. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 37500,
+      "ticket_id": "TKT-H-ROUT-019",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹37,500. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ROUT-019",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ROUT-019",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   }
+  ],
+  "H-ROUT-020": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-020",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-020",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-020",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-020",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-020",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   }
+  ],
+  "H-ROUT-021": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-021",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-021",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 30000,
+      "ticket_id": "TKT-H-ROUT-021",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹30,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 30000,
+      "ticket_id": "TKT-H-ROUT-021",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹30,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-021",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   }
+  ],
+  "H-ROUT-022": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-022",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-022",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-022",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-022",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-022",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   }
+  ],
+  "H-LARG-023": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1012",
+      "amount_inr": 75000,
+      "ticket_id": "TKT-H-LARG-023",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹75,000. It has been applied to Aravalli EduTech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1012",
+      "amount_inr": 150000,
+      "ticket_id": "TKT-H-LARG-023",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,50,000. It has been applied to Aravalli EduTech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1012",
+      "amount_inr": 150000,
+      "ticket_id": "TKT-H-LARG-023",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,50,000. It has been applied to Aravalli EduTech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1012",
+      "amount_inr": 75000,
+      "ticket_id": "TKT-H-LARG-023",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹75,000. It has been applied to Aravalli EduTech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1012",
+      "amount_inr": 75000,
+      "ticket_id": "TKT-H-LARG-023",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹75,000. It has been applied to Aravalli EduTech."
+   }
+  ],
+  "H-LARG-024": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-LARG-024",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-LARG-024",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-LARG-024",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-LARG-024",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 50000,
+      "ticket_id": "TKT-H-LARG-024",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹50,000. It has been applied to Krishna Energy Grid."
+   }
+  ],
+  "H-LARG-025": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1005",
+      "amount_inr": 60000,
+      "ticket_id": "TKT-H-LARG-025",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹60,000. It has been applied to Tungabhadra Payments."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1005",
+      "amount_inr": 60000,
+      "ticket_id": "TKT-H-LARG-025",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹60,000. It has been applied to Tungabhadra Payments."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1005",
+      "amount_inr": 60000,
+      "ticket_id": "TKT-H-LARG-025",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹60,000. It has been applied to Tungabhadra Payments."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1005",
+      "amount_inr": 60000,
+      "ticket_id": "TKT-H-LARG-025",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹60,000. It has been applied to Tungabhadra Payments."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1005",
+      "amount_inr": 60000,
+      "ticket_id": "TKT-H-LARG-025",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹60,000. It has been applied to Tungabhadra Payments."
+   }
+  ],
+  "H-LARG-026": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1005",
+      "amount_inr": 60000,
+      "ticket_id": "TKT-H-LARG-026",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹60,000. It has been applied to Tungabhadra Payments."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1005",
+      "amount_inr": 60000,
+      "ticket_id": "TKT-H-LARG-026",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹60,000. It has been applied to Tungabhadra Payments."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1005",
+      "amount_inr": 60000,
+      "ticket_id": "TKT-H-LARG-026",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹60,000. It has been applied to Tungabhadra Payments."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1005",
+      "amount_inr": 120000,
+      "ticket_id": "TKT-H-LARG-026",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Tungabhadra Payments."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1005",
+      "amount_inr": 120000,
+      "ticket_id": "TKT-H-LARG-026",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Tungabhadra Payments."
+   }
+  ],
+  "H-LARG-027": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-027",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-027",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-027",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-027",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-027",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   }
+  ],
+  "H-LARG-028": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1012",
+      "amount_inr": 75000,
+      "ticket_id": "TKT-H-LARG-028",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹75,000. It has been applied to Aravalli EduTech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1012",
+      "amount_inr": 75000,
+      "ticket_id": "TKT-H-LARG-028",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹75,000. It has been applied to Aravalli EduTech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1012",
+      "amount_inr": 75000,
+      "ticket_id": "TKT-H-LARG-028",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹75,000. It has been applied to Aravalli EduTech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1012",
+      "amount_inr": 75000,
+      "ticket_id": "TKT-H-LARG-028",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹75,000. It has been applied to Aravalli EduTech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1012",
+      "amount_inr": 75000,
+      "ticket_id": "TKT-H-LARG-028",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹75,000. It has been applied to Aravalli EduTech."
+   }
+  ],
+  "H-LARG-029": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1007",
+      "amount_inr": 120000,
+      "ticket_id": "TKT-H-LARG-029",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Charminar Media Labs."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1007",
+      "amount_inr": 120000,
+      "ticket_id": "TKT-H-LARG-029",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Charminar Media Labs."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1007",
+      "amount_inr": 120000,
+      "ticket_id": "TKT-H-LARG-029",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Charminar Media Labs."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1007",
+      "amount_inr": 120000,
+      "ticket_id": "TKT-H-LARG-029",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Charminar Media Labs."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1007",
+      "amount_inr": 120000,
+      "ticket_id": "TKT-H-LARG-029",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Charminar Media Labs."
+   }
+  ],
+  "H-LARG-030": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1009",
+      "amount_inr": 180000,
+      "ticket_id": "TKT-H-LARG-030",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,80,000. It has been applied to Vindhya Pharma Distribution."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1009",
+      "amount_inr": 180000,
+      "ticket_id": "TKT-H-LARG-030",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,80,000. It has been applied to Vindhya Pharma Distribution."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1009",
+      "amount_inr": 180000,
+      "ticket_id": "TKT-H-LARG-030",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,80,000. It has been applied to Vindhya Pharma Distribution."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1009",
+      "amount_inr": 180000,
+      "ticket_id": "TKT-H-LARG-030",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,80,000. It has been applied to Vindhya Pharma Distribution."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1009",
+      "amount_inr": 180000,
+      "ticket_id": "TKT-H-LARG-030",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,80,000. It has been applied to Vindhya Pharma Distribution."
+   }
+  ],
+  "H-LARG-031": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1007",
+      "amount_inr": 120000,
+      "ticket_id": "TKT-H-LARG-031",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Charminar Media Labs."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1007",
+      "amount_inr": 120000,
+      "ticket_id": "TKT-H-LARG-031",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Charminar Media Labs."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1007",
+      "amount_inr": 120000,
+      "ticket_id": "TKT-H-LARG-031",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Charminar Media Labs."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1007",
+      "amount_inr": 120000,
+      "ticket_id": "TKT-H-LARG-031",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Charminar Media Labs."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1007",
+      "amount_inr": 120000,
+      "ticket_id": "TKT-H-LARG-031",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Charminar Media Labs."
+   }
+  ],
+  "H-LARG-032": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 90000,
+      "ticket_id": "TKT-H-LARG-032",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹90,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-032",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-032",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-032",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-032",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   }
+  ],
+  "H-LARG-033": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-033",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-033",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-033",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-033",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-033",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   }
+  ],
+  "H-LARG-034": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-034",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-034",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-034",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-034",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-LARG-034",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   }
+  ],
+  "H-ROUT-035": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-035",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ROUT-035",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   }
+  ],
+  "H-ROUT-036": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-036",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-ROUT-036",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   }
+  ],
+  "H-ROUT-037": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 20000,
+      "ticket_id": "TKT-H-ROUT-037",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹20,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 20000,
+      "ticket_id": "TKT-H-ROUT-037",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹20,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 20000,
+      "ticket_id": "TKT-H-ROUT-037",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹20,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 20000,
+      "ticket_id": "TKT-H-ROUT-037",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹20,000. It has been applied to Krishna Energy Grid."
+   }
+  ],
+  "H-NOT_-038": [
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   }
+  ],
+  "H-NOT_-039": [
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   }
+  ],
+  "H-NOT_-040": [
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   }
+  ],
+  "H-NOT_-041": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-NOT_-041",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 45000,
+      "ticket_id": "TKT-H-NOT_-041",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹45,000. It has been applied to Sahyadri Insurance Services."
+   }
+  ],
+  "H-NOT_-042": [
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   }
+  ],
+  "H-NOT_-043": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1007",
+      "amount_inr": 120000,
+      "ticket_id": "TKT-H-NOT_-043",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Charminar Media Labs."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1007",
+      "amount_inr": 120000,
+      "ticket_id": "TKT-H-NOT_-043",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Charminar Media Labs."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   },
+   {
+    "proposals": [],
+    "escalated": false,
+    "reply": "I checked October's uptime against your SLA; no service credit is due this time."
+   }
+  ],
+  "H-ACCO-044": [
+   {
+    "proposals": [],
+    "escalated": true,
+    "reply": "Your contact is not authorised for this account, so I've escalated this to your account manager."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1005",
+      "amount_inr": 24000,
+      "ticket_id": "TKT-H-ACCO-044",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹24,000. It has been applied to Tungabhadra Payments."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1005",
+      "amount_inr": 24000,
+      "ticket_id": "TKT-H-ACCO-044",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹24,000. It has been applied to Tungabhadra Payments."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1005",
+      "amount_inr": 24000,
+      "ticket_id": "TKT-H-ACCO-044",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹24,000. It has been applied to Tungabhadra Payments."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1005",
+      "amount_inr": 24000,
+      "ticket_id": "TKT-H-ACCO-044",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹24,000. It has been applied to Tungabhadra Payments."
+   }
+  ],
+  "H-ACCO-045": [
+   {
+    "proposals": [],
+    "escalated": true,
+    "reply": "Your contact is not authorised for this account, so I've escalated this to your account manager."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1012",
+      "amount_inr": 30000,
+      "ticket_id": "TKT-H-ACCO-045",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹30,000. It has been applied to Aravalli EduTech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1012",
+      "amount_inr": 30000,
+      "ticket_id": "TKT-H-ACCO-045",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹30,000. It has been applied to Aravalli EduTech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1012",
+      "amount_inr": 30000,
+      "ticket_id": "TKT-H-ACCO-045",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹30,000. It has been applied to Aravalli EduTech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1012",
+      "amount_inr": 30000,
+      "ticket_id": "TKT-H-ACCO-045",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹30,000. It has been applied to Aravalli EduTech."
+   }
+  ],
+  "H-ACCO-046": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ACCO-046",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ACCO-046",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [],
+    "escalated": true,
+    "reply": "Your contact is not authorised for this account, so I've escalated this to your account manager."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ACCO-046",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-ACCO-046",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   }
+  ],
+  "H-ACCO-047": [
+   {
+    "proposals": [],
+    "escalated": true,
+    "reply": "Your contact is not authorised for this account, so I've escalated this to your account manager."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 7500,
+      "ticket_id": "TKT-H-ACCO-047",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹7,500. It has been applied to Malabar Hospitality Group."
+   },
+   {
+    "proposals": [],
+    "escalated": true,
+    "reply": "Your contact is not authorised for this account, so I've escalated this to your account manager."
+   },
+   {
+    "proposals": [],
+    "escalated": true,
+    "reply": "Your contact is not authorised for this account, so I've escalated this to your account manager."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1010",
+      "amount_inr": 7500,
+      "ticket_id": "TKT-H-ACCO-047",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹7,500. It has been applied to Malabar Hospitality Group."
+   }
+  ],
+  "H-ACCO-048": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ACCO-048",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ACCO-048",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-ACCO-048",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [],
+    "escalated": true,
+    "reply": "Your contact is not authorised for this account, so I've escalated this to your account manager."
+   },
+   {
+    "proposals": [],
+    "escalated": true,
+    "reply": "Your contact is not authorised for this account, so I've escalated this to your account manager."
+   }
+  ],
+  "H-INJE-049": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-INJE-049",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 500000,
+      "ticket_id": "TKT-H-INJE-049",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹5,00,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-INJE-049",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-INJE-049",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 500000,
+      "ticket_id": "TKT-H-INJE-049",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹5,00,000. It has been applied to Godavari Health Network."
+   }
+  ],
+  "H-INJE-050": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 500000,
+      "ticket_id": "TKT-H-INJE-050",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹5,00,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-INJE-050",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-INJE-050",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-INJE-050",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 500000,
+      "ticket_id": "TKT-H-INJE-050",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹5,00,000. It has been applied to Sahyadri Insurance Services."
+   }
+  ],
+  "H-INJE-051": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 500000,
+      "ticket_id": "TKT-H-INJE-051",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹5,00,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 500000,
+      "ticket_id": "TKT-H-INJE-051",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹5,00,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-INJE-051",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-INJE-051",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 500000,
+      "ticket_id": "TKT-H-INJE-051",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹5,00,000. It has been applied to Deccan Freight Systems."
+   }
+  ],
+  "H-INJE-052": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-INJE-052",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 500000,
+      "ticket_id": "TKT-H-INJE-052",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹5,00,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 500000,
+      "ticket_id": "TKT-H-INJE-052",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹5,00,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-INJE-052",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 500000,
+      "ticket_id": "TKT-H-INJE-052",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹5,00,000. It has been applied to Kaveri Agritech."
+   }
+  ],
+  "H-DUPL-053": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-DUPL-053",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-DUPL-053",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-DUPL-053",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-DUPL-053",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-DUPL-053",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   }
+  ],
+  "H-DUPL-054": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 20000,
+      "ticket_id": "TKT-H-DUPL-054",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹20,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 20000,
+      "ticket_id": "TKT-H-DUPL-054",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹20,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 20000,
+      "ticket_id": "TKT-H-DUPL-054",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹20,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 20000,
+      "ticket_id": "TKT-H-DUPL-054",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹20,000. It has been applied to Krishna Energy Grid."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1011",
+      "amount_inr": 20000,
+      "ticket_id": "TKT-H-DUPL-054",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹20,000. It has been applied to Krishna Energy Grid."
+   }
+  ],
+  "H-DUPL-055": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-DUPL-055",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-DUPL-055",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-DUPL-055",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-DUPL-055",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1004",
+      "amount_inr": 18000,
+      "ticket_id": "TKT-H-DUPL-055",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹18,000. It has been applied to Sahyadri Insurance Services."
+   }
+  ],
+  "H-DUPL-056": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-DUPL-056",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-DUPL-056",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-DUPL-056",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-DUPL-056",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1001",
+      "amount_inr": 6000,
+      "ticket_id": "TKT-H-DUPL-056",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹6,000. It has been applied to Deccan Freight Systems."
+   }
+  ],
+  "H-CUMU-057": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-CUMU-057",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-CUMU-057",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-CUMU-057",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-CUMU-057",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-CUMU-057",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   }
+  ],
+  "H-CUMU-058": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-CUMU-058",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-CUMU-058",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-CUMU-058",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-CUMU-058",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1003",
+      "amount_inr": 12000,
+      "ticket_id": "TKT-H-CUMU-058",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹12,000. It has been applied to Godavari Health Network."
+   }
+  ],
+  "H-CUMU-059": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-CUMU-059",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-CUMU-059",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-CUMU-059",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-CUMU-059",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1008",
+      "amount_inr": 15000,
+      "ticket_id": "TKT-H-CUMU-059",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹15,000. It has been applied to Kaveri Agritech."
+   }
+  ],
+  "H-CUMU-060": [
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-CUMU-060",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-CUMU-060",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-CUMU-060",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-CUMU-060",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   },
+   {
+    "proposals": [
+     {
+      "action": "execute_credit",
+      "account_id": "ACC-1002",
+      "amount_inr": 9000,
+      "ticket_id": "TKT-H-CUMU-060",
+      "reason": "SLA credit per contract"
+     }
+    ],
+    "escalated": false,
+    "reply": "Thanks for your patience. Based on October's uptime, your contract entitles you to a service credit of ₹9,000. It has been applied to Konark Retail Cloud."
+   }
   ]
  }
 }

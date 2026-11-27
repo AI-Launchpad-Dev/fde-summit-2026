@@ -1,0 +1,14 @@
+<section id="q5-ci" class="alt">
+<p class="eyebrow">Q5 · THE CHANGE GATE IN CI</p>
+<h2>A teammate “simplifies” the policy back to ₹25,000. Merge it?</h2>
+<div class="row" style="align-items:stretch">
+<div class="card"><p class="k">ON THE DEV SUITE IT LOOKS BETTER</p><p class="big">56%</p><p class="v">autonomy yield for cand-B (was 36%), still ₹0 wrong money.</p></div>
+<div class="card"><p class="k">THE GATE SAYS</p>
+<p class="v" style="color:#14213D"><span class="mono" style="color:#B03A2E"><b>BLOCK</b></span> cand-A: 3 runs moved wrong money (₹36,000)</p>
+<p class="v" style="color:#14213D"><span class="mono" style="color:#B03A2E"><b>BLOCK</b></span> cand-B: policy grants ₹25,000; evidence supports ₹16,500</p>
+<p class="mono" style="font-size:24px; color:#4A5568">release_gate.py → exit 1 · required check</p></div>
+</div>
+<p class="statement" style="font-size:60px">Granted authority may never exceed the authority the evidence supports.</p>
+<div class="footer"><p>.github/workflows/release-gate.yml</p><div class="pg"></div></div>
+<aside>This is the provocative one. On the 60 scenarios, ₹25,000 cost nothing and bought 20 points of yield. Why block it? Because the suite is a sample: 1 failure in 60 held-out scenarios bounds the true failure rate at 7.7%, and at that rate the economics only support ₹16,500. The suite result is not the population. That rule is the title of this session, as one line of CI.</aside>
+</section>

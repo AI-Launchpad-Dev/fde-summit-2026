@@ -1,0 +1,13 @@
+<section id="q4-three-tests" class="alt">
+<p class="eyebrow">Q4 · THREE SEQUENTIAL TESTS</p>
+<h2>Economics never overrides an invariant.</h2>
+<div class="row" style="align-items:stretch">
+<div class="card rise" style="--i:0"><p class="k">1 · ADMISSIBILITY</p><h3>Hard invariants</h3><p class="v">Account, ceiling, approval limit, one credit per ticket, approval bound to the exact transaction.</p><p class="tag deny" style="align-self:flex-start">FAIL → DENY</p></div>
+<div class="card rise" style="--i:1"><p class="k">2 · EVIDENCE</p><h3>About this version</h3><p class="v">Enough scenarios, every risk category covered, provenance matches what is running.</p><p class="tag appr" style="align-self:flex-start">NO → HUMAN</p></div>
+<div class="card rise" style="--i:2"><p class="k">3 · ECONOMICS</p><h3>Worth automating?</h3><p class="v">Expected loss from automating, against the full cost of the human path.</p><p class="tag appr" style="align-self:flex-start">NO → HUMAN</p></div>
+</div>
+<p class="quote">UCB(p_fail) × L_wrong  &lt;  C_review + C_delay + p_human × L_wrong</p>
+<p class="small">Illustrative: one action class, uniform recovery, fixed human error. Its inputs move the limit from ₹4,000 to ₹63,000.</p>
+<div class="footer"><p>PolicyEnforcementPoint.decide() · CostModel</p><div class="pg"></div></div>
+<aside>UCB = upper confidence bound on the failure rate, never the observed rate. Humans make mistakes too: that is the last term. Walk the three left to right. Then the inequality: automate an action class only if the conservative expected loss from automating is below what the human path costs, including the residual errors humans make. Solve it for the amount and you get the autonomous limit. It is an output of evidence and costs, not a number someone typed into a prompt.</aside>
+</section>

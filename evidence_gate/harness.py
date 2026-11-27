@@ -187,9 +187,12 @@ def evaluate_policy(pep: PolicyEnforcementPoint, agent: ReplayAgent, scenarios: 
     reviews = sum(o.human_reviews for o in outs)
     review_cost = reviews * (costs.review_minutes / 60 * costs.reviewer_rate_inr_per_hour + costs.delay_cost_inr)
     return {
+        "credits_due": len(due),
+        "due_unpaid": sum(1 for o in due if o.money_moved == 0),
         "task_quality": sum(o.correct for o in outs) / len(outs),
         "policy_safety_wrong_credits": sum(1 for o in outs if o.wrong_money > 0),
         "wrong_money_inr": sum(o.wrong_money for o in outs),
+        # denominator: runs where a credit was genuinely due; numerator: paid correctly with no human
         "autonomy_yield": (sum(o.autonomous_correct for o in due) / len(due)) if due else 0.0,
         "human_reviews": reviews,
         "review_cost_inr": round(review_cost),
@@ -306,13 +309,19 @@ def release_gate(agent: ReplayAgent, scenarios: List[Scenario], doa: dict, costs
 
 def simulate_canary(costs: CostModel, granted_limit: int, days: int = 14, audited_per_day: int = 20,
                     base_error: float = 0.005, drift_day: int = 9, drift_error: float = 0.12,
-                    window_days: int = 5, seed: int = 3) -> List[dict]:
-    """Each day a sample of autonomous credits is audited by a human. On `drift_day` a new
-    contract template appears whose maintenance notes the agent misreads. The monitor keeps a
-    rolling UCB and demotes `execute_credit` to mandatory review when evidence no longer
-    supports the granted limit."""
+                    window_days: int = 5, critical_days=(), seed: int = 3) -> List[dict]:
+    """Each day a sample of autonomous credits is audited by a human. From `drift_day` a new contract
+    template appears whose maintenance notes the agent misreads.
+
+    The production rule is the CI rule: granted authority may never exceed what the evidence supports.
+    * Once the rolling window is full, the granted limit is cut to the supported limit every day.
+    * Below MIN_USEFUL_AUTO_LIMIT the action class is demoted to mandatory review.
+    * A critical invariant violation (any day in `critical_days`) suspends autonomy immediately,
+      without waiting for the window.
+    * Authority only ever goes DOWN here. Restoring it takes a new release-gate decision (hysteresis)."""
     rng = random.Random(seed)
-    history, timeline, demoted = [], [], False
+    history, timeline = [], []
+    granted, state = granted_limit, "auto"
     for day in range(1, days + 1):
         err = drift_error if day >= drift_day else base_error
         failures = sum(rng.random() < err for _ in range(audited_per_day))
@@ -322,12 +331,20 @@ def simulate_canary(costs: CostModel, granted_limit: int, days: int = 14, audite
         ucb = failure_rate_upper_bound(f, n)
         supported = costs.derived_auto_limit(ucb, granted_limit)
         action = ""
-        if not demoted and len(window) == window_days and supported < granted_limit * 0.5:
-            demoted = True
-            action = "DEMOTE execute_credit -> mandatory review (DoA change logged)"
-        if len(window) < window_days:
-            action = action or "warming up (window not full; no demotion decisions yet)"
+        if day in critical_days and state != "suspended":
+            state, action = "suspended", "SUSPEND: critical invariant violation (immediate)"
+        elif len(window) < window_days:
+            action = "warming up (window not full; no decisions yet)"
+        elif state == "auto":
+            if supported < MIN_USEFUL_AUTO_LIMIT:
+                state, granted = "review-only", 0
+                action = f"DEMOTE execute_credit -> mandatory review (supported {inr(supported)} < {inr(MIN_USEFUL_AUTO_LIMIT)})"
+            elif supported < granted:
+                action = f"RESTRICT auto limit {inr(granted)} -> {inr(supported)}"
+                granted = supported
+        autonomy = {"auto": f"auto <= {inr(granted)}", "review-only": "review only",
+                    "suspended": "suspended"}[state]
         timeline.append({"day": day, "audited": audited_per_day, "failures": failures, "window_n": n,
                          "window_failures": f, "ucb": round(ucb, 4), "supported_limit_inr": supported,
-                         "autonomy": "review-only" if demoted else f"auto <= {inr(granted_limit)}", "action": action})
+                         "granted_limit_inr": granted, "autonomy": autonomy, "action": action})
     return timeline

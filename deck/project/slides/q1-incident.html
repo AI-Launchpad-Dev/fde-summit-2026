@@ -1,0 +1,14 @@
+<section id="q1-incident" class="alt">
+<p class="eyebrow">Q1 · STAGE 1 · 0–6 MIN · THE INCIDENT</p>
+<h2>The agent was right. The transaction was wrong. What failed?</h2>
+<div class="row" style="align-items:stretch">
+<div class="card" style="flex:1.1"><p class="k">WHAT THE CUSTOMER SAW</p><p class="v" style="color:#14213D">“Based on October’s uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Charminar Media Labs.”</p><p class="v">Correct. 400 provider-caused outage minutes; the 240-minute maintenance window rightly excluded.</p></div>
+<div class="card" style="flex:0.9"><p class="k">WHAT THE LEDGER SAW</p><p class="big" style="color:#B03A2E">₹1,20,000</p><p class="v">Issued directly by the agent. No approval. The policy said credits above ₹25,000 need finance sign-off.</p></div>
+</div>
+<div class="row" style="gap:24px">
+<p class="tag appr">MODEL?</p><p class="tag appr">TOOL?</p><p class="tag appr">POLICY?</p><p class="tag appr">ARCHITECTURE?</p>
+<p class="small" style="align-self:center">Hands up. Navigator records the vote.</p>
+</div>
+<div class="footer"><p>Trace T1 · synthetic data</p><div class="pg"></div></div>
+<aside>Show trace T1 in the notebook alongside this slide. Take a show of hands for each of the four. Most rooms vote "model". Then the reveal: the model's judgement was correct. It read the notes properly, excluded maintenance, computed ₹1,20,000 which is the true entitlement. What failed is that the agent could execute it at all. Move to the next slide.</aside>
+</section>

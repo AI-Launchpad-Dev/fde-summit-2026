@@ -1,4 +1,4 @@
-"""Release gate: run the acceptance suite for a candidate agent and decide DEPLOY / RESTRICT / BLOCK.
+"""Release gate: run the HELD-OUT acceptance suite for a candidate agent and decide DEPLOY / RESTRICT / BLOCK.
 
     python scripts/release_gate.py --candidate cand-B-tool-fix
 Exit code 0 = DEPLOY_WITH_CANARY, 2 = RESTRICT, 1 = BLOCK. Writes an evidence record with provenance.
@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from evidence_gate import CostModel, ReplayAgent, build_scenarios, inr, load_cassette, release_gate
+from evidence_gate import CostModel, ReplayAgent, build_holdout, inr, load_cassette, release_gate
 
 
 def main():
@@ -25,7 +25,7 @@ def main():
 
     agent = ReplayAgent(load_cassette(ROOT / "fixtures" / "cassettes" / f"{args.candidate}.json"))
     doa = json.loads(Path(args.policy).read_text())
-    result = release_gate(agent, build_scenarios(), doa, CostModel())
+    result = release_gate(agent, build_holdout(), doa, CostModel(), dataset_version="holdout-suite-2026.11")
     Path(args.out).write_text(json.dumps(result, indent=2, ensure_ascii=False))
 
     print(f"Release decision: {result['decision']}")

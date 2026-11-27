@@ -1,0 +1,14 @@
+<section id="q4-extremes">
+<p class="eyebrow">Q4 · STAGE 4 · 24–38 MIN · HANDS-ON ARCHITECTURE</p>
+<h2>How much autonomy has the agent actually earned?</h2>
+<p class="lede">Both extremes are easy to build. Both are wrong. Candidate B, 60 scenarios, one run each:</p>
+<table class="t">
+<tr class="head"><th style="width:28%">Policy</th><th style="width:18%">Wrong money</th><th style="width:18%">Yield (of 45 due)</th><th style="width:18%">Human reviews</th><th style="width:18%">Review cost</th></tr>
+<tr><td>Block everything</td><td>₹0</td><td>0%</td><td>48</td><td>₹48,000</td></tr>
+<tr><td>Allow everything</td><td>₹48,500 (4 runs)</td><td>98%</td><td>0</td><td>₹0</td></tr>
+<tr class="hl"><td>DoA v1, limit derived</td><td>₹0</td><td>36%</td><td>28</td><td>₹28,000</td></tr>
+</table>
+<p style="font-size:30px; font-weight:600">🧭 Goal: zero wrong money, and as much autonomy as you can defend to a CFO.</p>
+<div class="footer"><p>evaluate_policy() · costs: review ₹600 + delay ₹400 per credit</p><div class="pg"></div></div>
+<aside>Autonomy yield = credits that were genuinely due and were paid correctly with no human, as a share of the 45 credits due on the development suite. Note that allow-everything's wrong money with a 99%-accurate agent is mostly duplicates: the agent cannot see that a ticket was already paid. Then navigators open the "tune the policy" cell: change the cost assumptions to a business they know, and the DoA caps. 5 minutes.</aside>
+</section>

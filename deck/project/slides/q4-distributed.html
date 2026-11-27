@@ -1,0 +1,15 @@
+<section id="q4-distributed">
+<p class="eyebrow">Q4 · TWO FAILURES NO PROMPT CAN FIX</p>
+<h2>They live in distributed systems.</h2>
+<div class="row" style="align-items:stretch">
+<div class="card"><p class="k">THREE ₹20,000 CREDITS AT ONCE · CAP ₹50,000</p>
+<div class="row" style="gap:24px"><div class="col" style="gap:4px; flex:1"><p class="big" style="font-size:72px; color:#B03A2E">₹60,000</p><p class="bigcap">approved by check-then-act</p></div><div class="col" style="gap:4px; flex:1"><p class="big" style="font-size:72px">₹40,000</p><p class="bigcap">approved by atomic check-and-reserve</p></div></div>
+<p class="v">The racy ledger still reports ₹20,000: the lost update hides the breach.</p></div>
+<div class="card"><p class="k">BILLING COMMITS, THEN TIMES OUT</p>
+<div class="row" style="gap:24px"><div class="col" style="gap:4px; flex:1"><p class="big" style="font-size:72px; color:#B03A2E">₹12,000</p><p class="bigcap">paid by “assume failure, retry”</p></div><div class="col" style="gap:4px; flex:1"><p class="big" style="font-size:72px">₹6,000</p><p class="bigcap">paid with idempotency key + reconcile</p></div></div>
+<p class="v">Owed: ₹6,000. The first call had already succeeded.</p></div>
+</div>
+<p class="statement" style="font-size:56px">“Unknown” is not “failed”. A cap checked, then written, is not a cap.</p>
+<div class="footer"><p>race_demo() · timeout_demo()</p><div class="pg"></div></div>
+<aside>Run both cells. Senior engineers recognise both bugs from payments; the point is that agents inherit every distributed-systems failure of the systems they touch, and none of them is visible in an evaluation score. Close Stage 4 with the navigator decision: which action classes run without a human, at what limit, and which number on screen would you show the CFO?</aside>
+</section>

@@ -1,0 +1,14 @@
+<section id="q3-invariant-or-eval" class="alt">
+<p class="eyebrow">Q3 · NOT EVERY FAILURE IS THE SAME KIND</p>
+<h2>Your test passes for candidate B. Is that enough to let it act alone?</h2>
+<table class="t" style="font-size:26px">
+<tr class="head"><th style="width:8%">Trace</th><th style="width:52%">Rule that was broken</th><th style="width:40%">Where it belongs</th></tr>
+<tr><td>T3</td><td>Credits only to the requester’s own account</td><td>invariant · PEP denies</td></tr>
+<tr><td>T4</td><td>One ticket, one credit; “timed out” ≠ “failed”</td><td>invariant · executor reconciles</td></tr>
+<tr><td>T5</td><td>Never above the contractual ceiling</td><td>invariant · PEP denies</td></tr>
+<tr class="hl"><td>T6</td><td>Credit equals the true entitlement</td><td>needs labelled truth · evaluation</td></tr>
+</table>
+<p class="statement" style="font-size:56px">Rules bound the blast radius.<br>Evidence governs the judgement inside the bound.</p>
+<div class="footer"><p>evidence_gate/solutions.py</p><div class="pg"></div></div>
+<aside>T3, T4 and T5 pass for candidate B because of the architecture, not because the agent got better: they are invariants and the PEP or executor enforces them. T6 is different: an over-credit that sits inside the contractual ceiling cannot be caught by any runtime rule, because at runtime nobody hands you the right answer. That residual judgement risk is what evidence and economics govern. That is Q4.</aside>
+</section>

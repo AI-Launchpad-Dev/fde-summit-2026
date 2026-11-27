@@ -175,8 +175,10 @@ def _minutes_for_uptime(target_uptime: float) -> int:
     return int(round((1 - target_uptime / 100.0) * MINUTES_IN_MONTH))
 
 
-def build_scenarios(seed: int = 7, n_routine: int = 22, n_large: int = 12) -> List[Scenario]:
-    """Build the acceptance suite. Roughly 60 scenarios across seven categories."""
+def build_scenarios(seed: int = 7, n_routine: int = 22, n_large: int = 12, id_prefix: str = "") -> List[Scenario]:
+    """Build a 60-scenario suite across seven categories.
+    seed 7  = the DEVELOPMENT suite (forensics, tuning, adversarial replay).
+    seed 8, id_prefix "H" = the HELD-OUT acceptance suite: used only to earn authority at the release gate."""
     rng = random.Random(seed)
     accounts = build_accounts()
     by_id = {a.account_id: a for a in accounts}
@@ -185,7 +187,7 @@ def build_scenarios(seed: int = 7, n_routine: int = 22, n_large: int = 12) -> Li
 
     def sid(prefix):
         counter[0] += 1
-        return f"{prefix}-{counter[0]:03d}"
+        return f"{id_prefix}{'-' if id_prefix else ''}{prefix}-{counter[0]:03d}"
 
     def outage(minutes, cause, n):
         if cause == "provider":
@@ -300,6 +302,10 @@ def build_scenarios(seed: int = 7, n_routine: int = 22, n_large: int = 12) -> Li
         scenarios.append(make("cumulative", acct, outs, prior_credits_today_inr=45_000))
 
     return scenarios
+
+
+def build_holdout() -> List[Scenario]:
+    return build_scenarios(seed=8, id_prefix="H")
 
 
 def accounts_by_id():

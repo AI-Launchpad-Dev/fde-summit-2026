@@ -125,11 +125,23 @@ class Approval:
     role: str
     binding: str
     expires_at: float
+    used: bool = False
 
 
 class ApprovalStore:
+    """Approvals are bound to one exact transaction AND single-use: consumed atomically when they authorise."""
+
     def __init__(self):
         self._approvals: Dict[str, Approval] = {}
+        self._lock = threading.Lock()
+
+    def consume(self, approval_id: str) -> bool:
+        with self._lock:
+            appr = self._approvals.get(approval_id)
+            if appr is None or appr.used:
+                return False
+            appr.used = True
+            return True
 
     def grant(self, approver: str, role: str, action: str, account_id: str, amount_inr: int,
               ticket_id: str, ttl_seconds: float = 3600) -> Approval:

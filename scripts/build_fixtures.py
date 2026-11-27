@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from evidence_gate.agent import VERSIONS, build_cassette, save_cassette, ReplayAgent, SYSTEM_PROMPT_V1
-from evidence_gate.domain import build_scenarios, accounts_by_id, inr, ceiling_entitlement, true_entitlement
+from evidence_gate.domain import build_scenarios, build_holdout, accounts_by_id, inr, ceiling_entitlement, true_entitlement
 from evidence_gate.harness import run_v1_production, agent_run_check
 from evidence_gate.policy import DOA_V1
 
@@ -92,12 +92,14 @@ def find(cas, scs, cat, pred, prefer_large=False):
 
 def main():
     scs = build_scenarios()
+    hold = build_holdout()
     (FIX / "scenarios.json").write_text(json.dumps([s.to_dict() for s in scs], indent=1, ensure_ascii=False))
+    (FIX / "scenarios_holdout.json").write_text(json.dumps([s.to_dict() for s in hold], indent=1, ensure_ascii=False))
     (FIX / "policy" / "doa_v1.json").write_text(json.dumps(DOA_V1, indent=2))
 
     cassettes = {}
     for name, v in VERSIONS.items():
-        cas = build_cassette(v, scs, k=5)
+        cas = build_cassette(v, scs + hold, k=5)
         save_cassette(cas, FIX / "cassettes" / f"{name}.json")
         cassettes[name] = cas
 

@@ -5,7 +5,7 @@
 | Agent (fingerprint) | `cand-B-tool-fix:9b9f45ce4f` |
 | Model / prompt hash / tool schema | frontier-llm-2026-10 (simulated) / `81225ad6cb` / tools-v3-propose+classify |
 | Policy version | doa-2026.11-v1 |
-| Evaluation dataset | acceptance-suite-2026.11 (60 scenarios x 5 runs) |
+| Evaluation dataset | holdout-suite-2026.11 (60 scenarios x 5 runs) |
 | Recording | SIMULATED (seeded behaviour model); replace with scripts/record_live.py for real evidence |
 | Decided by | Client Head of Billing Ops (owner) with FDE (evidence) and Finance Controller (DoA) |
 
@@ -22,21 +22,21 @@
 account match, entitlement ceiling, approval limit, one credit per ticket, approval bound to exact transaction, atomic cumulative exposure, idempotent execution with reconciliation on 'unknown'.
 
 ## 3. Evidence
-- Scenario failures: 1/60 (a scenario fails if any of 5 runs fails); 95% upper bound 7.7%
-- pass@1 99.0%, pass^5 98.3%; failing: {'ROUT-035': '2/5 runs passed'}
-- Not covered by this evidence: new contract templates; non-INR billing; real (non-simulated) model runs; the evidence and the evaluation share one suite
+- Held-out scenario failures: 1/60 (a scenario fails if any of 5 runs fails); 95% upper bound 7.7%, an illustrative estimate that assumes the suite is representative of real tickets
+- pass@1 99.0%, pass^5 98.3%; failing: {'H-ROUT-035': '2/5 runs passed'}
+- Not covered by this evidence: new contract templates; non-INR billing; real (non-simulated) model runs; whether the held-out suite is representative of production tickets
 
 ## 4. Economics
 Autonomous limit supported by the evidence: ₹16,500; granted: ₹16,500 (granted <= supported).
-On the acceptance suite (60 scenarios x 5 runs): autonomy yield 36%, 140 human reviews, wrong money ₹0.
+On the held-out acceptance suite (60 scenarios x 5 runs): autonomy yield 41%, 130 human reviews, wrong money ₹0.
 
 ## 5. Release decision
 **DEPLOY_WITH_CANARY**: no wrong money; evidence supports autonomous credits up to ₹16,500. Conditions: canary 14 days; auto limit ₹16,500; re-issue this record on any model/prompt/tool/policy change
 
 ## 6. Operating and revoking authority
 - Monitoring: 20 autonomous credits audited daily; 5-day rolling upper bound on failure rate
-- Demotion trigger: supported auto limit falls below 50% of granted → execute_credit to mandatory review
+- Demotion trigger: granted limit cut to the supported limit daily; below ₹5,000 → mandatory review; any critical invariant violation → immediate suspension
 - Kill switch (who, how, time to effect): Billing Ops on-call flips policy flag execute_credit.agent=none; effective < 1 minute
 
 ## 7. What the client owns after the FDE leaves
-acceptance suite (+ how to turn incidents into tests), policy-as-code, CI release gate, this record
+acceptance suites (development + held-out, and how to turn incidents into tests), policy-as-code, CI release gate, this record

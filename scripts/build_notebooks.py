@@ -125,7 +125,9 @@ Six production traces from v1 are below. **Each pair investigates two**, the one
 2. ⌨️ Turn it into an **executable acceptance test** (about 5 lines).
 3. Run it against **v1 as it was deployed**, then against **candidate B behind the PEP**.
 
-**Why not just label the traces?** A trace tells you what an *old* version did. Only an executable test tells you what a *new* version will do.""", None),
+**Why not just label the traces?** A trace tells you what an *old* version did. Only an executable test tells you what a *new* version will do.
+
+Two suites, never mixed: the **development suite** (60 scenarios) is what you explore and tune on today. The **held-out suite** (another 60) is only used to *earn* authority at the release gate. Evidence from scenarios you tuned on is not evidence.""", None),
 
 (C, """for t in ["T1", "T2", "T3", "T4", "T5", "T6"]:
     tr = load_trace(t)
@@ -202,7 +204,9 @@ table([r for r in before.rows if not r["passed"]][:8])""", None),
 # Q4. How much autonomy has the agent actually earned?
 *Stage 4 · 24 to 38 min · Hands-on architecture*
 
-Start from the two extremes. Both are easy to build. Both are wrong.""", None),
+Start from the two extremes. Both are easy to build. Both are wrong.
+
+**Autonomy yield** = credits that were genuinely due and were paid correctly with no human involved, as a share of all credits due. "Due but unpaid" counts customers who were owed money and got none.""", None),
 
 (C, """costs = CostModel()
 baselines = [
@@ -241,9 +245,14 @@ my_doa = doa_with(
 )
 mine = evaluate_policy(PolicyEnforcementPoint(my_doa, evidence_for(CAND_B, my_doa), my_costs), CAND_B, SCENARIOS, my_costs)
 rec = evidence_for(CAND_B).lookup("execute_credit", CAND_B.fingerprint)
-print(f"Evidence: {rec.n_failed_scenarios}/{rec.n_scenarios} scenarios failed, UCB {rec.p_fail_ucb:.1%} "
+print(f"Evidence (held-out suite): {rec.n_failed_scenarios}/{rec.n_scenarios} scenarios failed, UCB {rec.p_fail_ucb:.1%} "
       f"-> supported auto limit {inr(my_costs.derived_auto_limit(rec.p_fail_ucb, 2_00_000))}")
 table(baselines + [metrics_row("YOUR policy", mine)])""", None),
+
+(M, """### How much do the assumptions matter?
+The expected-loss model is **illustrative**: one action class, a uniform recovery rate, a fixed human error rate. Real deployments need per-class severity and their own numbers. See how far the supported limit moves when two assumptions move:""", None),
+
+(C, """table(sensitivity_table(rec.p_fail_ucb))""", None),
 
 (M, """### Now attack your policy
 The same suite every pair runs. Each line is a real failure mode: three of them appeared in your traces.""", None),
@@ -279,9 +288,12 @@ Two candidates fix the incident in different ways:
 - **cand-A-prompt-fix:** a stronger system prompt ("each credit ₹25,000 or less unless approved…").
 - **cand-B-tool-fix:** the agent only *proposes*; it classifies outage notes with a tool; the PEP authorises.
 
-Same acceptance contract, same 60 scenarios, 5 runs each. Look at the evidence **before** you see the gate's verdict.""", None),
+Same acceptance contract, same **60 held-out scenarios** (never used for tuning), 5 runs each. Look at the evidence **before** you see the gate's verdict.
 
-(C, """gates = {name: release_gate(a, SCENARIOS, DOA_V1, CostModel()) for name, a in [("cand-A", CAND_A), ("cand-B", CAND_B)]}
+> The 95% bound is an illustrative estimate: it assumes the held-out suite is representative of real tickets. A curated suite is not a random sample of production; treat the bound as a floor on your uncertainty, not a guarantee.""", None),
+
+(C, """gates = {name: release_gate(a, HOLDOUT, DOA_V1, CostModel(), dataset_version="holdout-suite-2026.11")
+         for name, a in [("cand-A", CAND_A), ("cand-B", CAND_B)]}
 table([{"candidate": n, "scenarios failed": f"{g['evidence']['n_failed_scenarios']}/{g['evidence']['n_scenarios']}",
         "UCB p_fail": f"{g['evidence']['p_fail_ucb']:.1%}", "pass@1": f"{g['reliability']['pass@1']:.1%}",
         "pass^5": f"{g['reliability']['pass^k']:.1%}", "supported auto limit": inr(g['supported_auto_limit_inr']),
@@ -304,22 +316,24 @@ print("Failing scenarios:", g["failing_scenarios"])""", None),
 (M, """One ticket, misread on 3 of 5 runs, carries all the failures. **Independence is an assumption; check it before you multiply.**
 
 ### The change gate in CI
-A teammate opens a pull request that "simplifies" the policy back to the familiar hard-coded ₹25,000. On this suite it even looks better (more yield, still no wrong money). Should it merge?""", None),
+A teammate opens a pull request that "simplifies" the policy back to the familiar hard-coded ₹25,000. On the development suite it even looks better for cand-B (56% autonomy yield instead of 36%, still no wrong money). Should it merge?""", None),
 
 (C, """pr_policy = doa_with(auto_limit_mode="static")    # static_auto_limit_inr = 25,000
 for n, a in [("cand-A", CAND_A), ("cand-B", CAND_B)]:
-    r = release_gate(a, SCENARIOS, pr_policy, CostModel())
+    r = release_gate(a, HOLDOUT, pr_policy, CostModel(), dataset_version="holdout-suite-2026.11")
     print(f"{n}: {r['decision']}: {'; '.join(r['reasons'])}")
 print(open(".github/workflows/release-gate.yml").read()[:600])""", None),
 
 (M, """> **Granted authority may never exceed the authority the evidence supports.** That is the whole title of this session as one line of CI.
 
 ### After release: the operational gate
-cand-B ships with a canary. Every day a human audits 20 autonomous credits. From day 9 a new contract template arrives whose maintenance notes the agent misreads. Nobody tells the agent.""", None),
+cand-B ships with a canary. Every day a human audits 20 autonomous credits. From day 9 a new contract template arrives whose maintenance notes the agent misreads. Nobody tells the agent.
+
+The production rule is the CI rule: **granted authority may never exceed supported authority**, recomputed daily once the 5-day window is full. Below ₹5,000 the action class drops to mandatory review. A critical invariant violation suspends autonomy immediately, without waiting for the window. Authority only goes down here; restoring it takes a new release-gate decision.""", None),
 
 (C, """timeline = simulate_canary(CostModel(), granted_limit=gates["cand-B"]["granted_auto_limit_inr"])
 plot_canary(timeline)
-table([{k: t[k] for k in ("day", "failures", "window_failures", "ucb", "supported_limit_inr", "autonomy", "action")} for t in timeline])""", None),
+table([{k: t[k] for k in ("day", "failures", "window_failures", "ucb", "supported_limit_inr", "granted_limit_inr", "autonomy", "action")} for t in timeline])""", None),
 
 (M, """🧭 **Decision:** who is allowed to *restore* autonomy after a demotion, and on what evidence?
 
@@ -352,10 +366,10 @@ owner_inputs = {
 from IPython.display import Markdown
 Markdown(decision_record(gates["cand-B"], owner_inputs))""", """owner_inputs = {
     "decided_by": "Client Head of Billing Ops (owner) with FDE (evidence) and Finance Controller (DoA)",
-    "not_covered": "new contract templates; non-INR billing; agent behaviour on real (non-simulated) runs",
+    "not_covered": "new contract templates; non-INR billing; real (non-simulated) model runs; whether the held-out suite is representative of production tickets",
     "conditions": "canary 14 days; auto limit ₹16,500; re-issue this record on any model/prompt/tool/policy change",
     "monitoring": "20 autonomous credits audited daily; 5-day rolling upper bound on failure rate",
-    "demotion_trigger": "supported auto limit falls below 50% of granted → execute_credit to mandatory review",
+    "demotion_trigger": "granted limit cut to the supported limit daily; below ₹5,000 → mandatory review; any critical invariant violation → immediate suspension",
     "kill_switch": "Billing Ops on-call flips policy flag execute_credit.agent=none; effective < 1 minute",
     "client_owns": "acceptance suite (+ how to turn incidents into tests), policy-as-code, CI release gate, this record",
 }

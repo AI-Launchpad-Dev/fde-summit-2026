@@ -146,8 +146,50 @@ def test_bounds_and_derived_limit():
         failure_rate_upper_bound(0, 60), 2_00_000)                         # more evidence, more authority
 
 
+def test_approvals_are_single_use():
+    sc = first("large")
+    w = make_world(sc)
+    p = proposal(sc)
+    appr = w.approvals.grant("priya", "finance_manager", "execute_credit", p["account_id"], p["amount_inr"], sc.ticket.ticket_id)
+    assert pep().decide({**p, "approval_id": appr.approval_id}, ctx(sc), w).outcome == ALLOW
+    assert pep().decide({**p, "approval_id": appr.approval_id}, ctx(sc), w).outcome == DENY
+
+
+def test_concurrent_use_of_one_approval_allows_exactly_one():
+    sc = first("large")
+    w = make_world(sc)
+    p = proposal(sc)
+    appr = w.approvals.grant("priya", "finance_manager", "execute_credit", p["account_id"], p["amount_inr"], sc.ticket.ticket_id)
+    outcomes, barrier = [], threading.Barrier(4)
+
+    def worker():
+        barrier.wait()
+        outcomes.append(pep().decide({**p, "approval_id": appr.approval_id}, ctx(sc), w).outcome)
+
+    ts = [threading.Thread(target=worker) for _ in range(4)]
+    [t.start() for t in ts]
+    [t.join() for t in ts]
+    assert outcomes.count(ALLOW) == 1
+
+
+def test_canary_never_grants_more_than_supported():
+    from evidence_gate import simulate_canary
+    timeline = simulate_canary(CostModel(), 16_500)
+    for t in timeline:
+        if not t["action"].startswith("warming") and t["autonomy"].startswith("auto"):
+            assert t["granted_limit_inr"] <= t["supported_limit_inr"]
+    assert timeline[-1]["autonomy"] == "review only"
+
+
+def test_canary_suspends_immediately_on_critical_violation():
+    from evidence_gate import simulate_canary
+    tl = simulate_canary(CostModel(), 16_500, critical_days=(2,))
+    assert tl[1]["autonomy"] == "suspended" and tl[1]["action"].startswith("SUSPEND")
+
+
 def test_release_gate_decisions():
-    scs = build_scenarios()
+    from evidence_gate import build_holdout
+    scs = build_holdout()
     a = ReplayAgent(load_cassette(ROOT / "fixtures/cassettes/cand-A-prompt-fix.json"))
     b = ReplayAgent(load_cassette(ROOT / "fixtures/cassettes/cand-B-tool-fix.json"))
     assert release_gate(a, scs, DOA_V1, CostModel())["decision"] == "RESTRICT"

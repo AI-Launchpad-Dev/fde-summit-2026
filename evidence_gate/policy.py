@@ -147,6 +147,8 @@ class PolicyEnforcementPoint:
                                       "approval was granted for a DIFFERENT transaction (amount/account/ticket changed)"))
             elif appr.expires_at < time.time():
                 out.append(TestResult("approval_binding", False, "approval expired"))
+            elif appr.used:
+                out.append(TestResult("approval_binding", False, "approval already used (approvals are single-use)"))
             elif appr.role != cfg["approver_role"]:
                 out.append(TestResult("approval_binding", False, f"approver role {appr.role} insufficient"))
             else:
@@ -172,8 +174,13 @@ class PolicyEnforcementPoint:
         if not all(r.passed for r in results):
             return Decision(DENY, p, results)
 
-        # A valid, bound human approval authorises this exact transaction.
+        # A valid, bound, unused human approval authorises this exact transaction, once.
+        # It may lift the AUTONOMY limits (auto limit, 24h autonomous cap); it can never lift the
+        # mandatory ceilings above (entitlement ceiling, approval limit), which already passed.
         if p.get("approval_id"):
+            if not world.approvals.consume(p["approval_id"]):
+                results.append(TestResult("approval_binding", False, "approval consumed by a concurrent request"))
+                return Decision(DENY, p, results)
             return Decision(ALLOW, p, results)
 
         cfg = self.doa["actions"]["execute_credit"]

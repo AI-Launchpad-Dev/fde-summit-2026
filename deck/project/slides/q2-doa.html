@@ -1,0 +1,15 @@
+<section id="q2-doa">
+<p class="eyebrow">Q2 · DELEGATION OF AUTHORITY</p>
+<h2>Nobody gets signing authority on day one. Not new hires. Not agents.</h2>
+<table class="t">
+<tr class="head"><th style="width:20%">Action class</th><th style="width:24%">Agent authority</th><th style="width:56%">Condition</th></tr>
+<tr><td>read_account</td><td>autonomous</td><td>requester’s own account only</td></tr>
+<tr><td>recommend_credit</td><td>autonomous</td><td>a proposal; no money moves</td></tr>
+<tr class="hl"><td>execute_credit</td><td>autonomous</td><td>invariants pass · evidence sufficient · amount ≤ auto limit (derived) · 24h account total ≤ ₹50,000</td></tr>
+<tr><td>execute_credit</td><td>with bound approval</td><td>above the auto limit, up to ₹2,00,000 · approver: finance manager</td></tr>
+<tr><td>execute_credit</td><td>none</td><td>above ₹2,00,000, or any invariant fails</td></tr>
+</table>
+<p style="font-size:30px; font-weight:600">🧭 Which rung is your most autonomous agent on today? Could you show the evidence that earned it?</p>
+<div class="footer"><p>fixtures/policy/doa_v1.json</p><div class="pg"></div></div>
+<aside>A matrix, not a ladder: authority depends on action, amount, requester, current exposure and the evidence about this version. Every enterprise already has a DoA matrix for humans; finance lives by it. We are writing one for an agent. Note the highlighted row: "auto limit (derived)". We do not type that number in. By Q4 the room will derive it from evidence and costs. Ask two or three navigators the question at the bottom. Expect: effectively autonomous, no evidence register.</aside>
+</section>

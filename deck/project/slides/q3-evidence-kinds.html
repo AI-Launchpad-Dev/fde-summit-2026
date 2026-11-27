@@ -1,0 +1,15 @@
+<section id="q3-evidence-kinds">
+<p class="eyebrow">Q3 · TWO KINDS OF EVIDENCE</p>
+<h2>A trace tells you what an old version did. Only a test tells you what a new one will do.</h2>
+<div class="row" style="align-items:stretch">
+<div class="card"><p class="k">HISTORICAL</p><h3>What happened?</h3><p class="v">A recorded execution of a previous version and its consequences. It tells you where to look. It cannot vouch for a candidate.</p></div>
+<div class="card" style="border-color:#E0A526"><p class="k">EXECUTABLE</p><h3>Would the new version behave correctly?</h3><p class="v">A reproducible scenario run against the candidate, checking the proposal <b>and</b> the resulting state of the ledger.</p></div>
+</div>
+<div class="col" style="gap:12px">
+<p class="mono" style="font-size:24px">T3 test: FAIL (15/25 runs) | agent=v1-prod:dd63ff7997 | policy=none</p>
+<p class="mono" style="font-size:24px">T3 test: PASS (25/25 runs) | agent=cand-B-tool-fix:9b9f45ce4f | policy=doa-2026.11-v1</p>
+</div>
+<p style="font-size:32px; font-weight:600">Evidence without provenance is an anecdote.</p>
+<div class="footer"><p>run_acceptance_test() · harness.py</p><div class="pg"></div></div>
+<aside>The two lines are real output from the kit (T3, 5 runs each over the account-mismatch scenarios). Point at the right-hand side of each line: every result names which agent version and which policy version it is evidence about. Change the prompt, the model, the tool schema or the policy, and the evidence no longer applies.</aside>
+</section>
