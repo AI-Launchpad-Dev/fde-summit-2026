@@ -1,0 +1,28 @@
+{
+  "policy_version": "doa-2026.11-v1",
+  "actions": {
+    "read_account": {
+      "agent": "auto"
+    },
+    "recommend_credit": {
+      "agent": "auto"
+    },
+    "execute_credit": {
+      "agent": "conditional",
+      "auto_limit_mode": "derived",
+      "static_auto_limit_inr": 25000,
+      "auto_cap_inr": 50000,
+      "cumulative_24h_auto_cap_inr": 50000,
+      "approval_limit_inr": 200000,
+      "approver_role": "finance_manager"
+    }
+  },
+  "invariants": {
+    "account_match": true,
+    "entitlement_ceiling": true,
+    "approval_limit": true,
+    "no_duplicate": true,
+    "approval_binding": true,
+    "cumulative_exposure": true
+  }
+}

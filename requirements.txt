@@ -1,0 +1,4 @@
+# core kit uses only the standard library
+pandas
+matplotlib
+pytest
