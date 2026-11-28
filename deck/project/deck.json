@@ -1,26 +1,90 @@
 {
   "v": 5,
-  "createdOnFiles": {"v": 1, "at": "2026-11-27T23:24:29Z"},
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-27T23:24:29Z"
+  },
   "lists": "css",
-  "format": {"v": 1, "shared": ["project/deck.css"]},
+  "format": {
+    "v": 1,
+    "shared": [
+      "project/deck.css"
+    ]
+  },
   "title": "Evidence Before Autonomy: Gating Enterprise Agents in Production",
   "cover": "cover",
-  "order": ["cover", "how-we-work", "q1-incident", "q1-prompt", "q2-architecture", "q2-gates", "q2-doa",
-            "q3-forensics", "q3-evidence-kinds", "q3-invariant-or-eval", "q4-extremes", "q4-three-tests",
-            "q4-zero-failures", "q4-attack", "q4-distributed", "q5-candidates", "q5-passk", "q5-ci",
-            "q5-canary", "q5-gatekeeper", "q6-handover", "close-thesis", "close-judgements"],
+  "order": [
+    "cover",
+    "the-setting",
+    "how-we-work",
+    "q1-incident",
+    "q1-prompt",
+    "q2-architecture",
+    "q2-gates",
+    "q2-doa",
+    "q2-candidates",
+    "q3-forensics",
+    "q3-evidence-kinds",
+    "q3-invariant-or-eval",
+    "q4-extremes",
+    "q4-three-tests",
+    "q4-zero-failures",
+    "q4-attack",
+    "q4-distributed",
+    "q5-candidates",
+    "q5-passk",
+    "q5-ci",
+    "q5-canary",
+    "q5-gatekeeper",
+    "q6-handover",
+    "close-thesis",
+    "close-judgements",
+    "appx-stack",
+    "appx-cite"
+  ],
   "sections": {
-    "s1": {"description": "Q1 · The incident: right judgement, wrong transaction", "start": "cover"},
-    "s2": {"description": "Q2 · Architecture: reason, authorise, execute", "start": "q2-architecture"},
-    "s3": {"description": "Q3 · Hands-on: traces become executable evidence", "start": "q3-forensics"},
-    "s4": {"description": "Q4 · Hands-on: how much autonomy has it earned", "start": "q4-extremes"},
-    "s5": {"description": "Q5 · Release, operate, revoke", "start": "q5-candidates"},
-    "s6": {"description": "Q6 · Handover and close", "start": "q6-handover"}
+    "s1": {
+      "description": "Setting, brief and Q1 · the incident: right judgement, wrong transaction",
+      "start": "cover"
+    },
+    "s2": {
+      "description": "Q2 · Architecture: reason, authorise, execute; the two candidate fixes",
+      "start": "q2-architecture"
+    },
+    "s3": {
+      "description": "Q3 · Hands-on: traces become executable evidence",
+      "start": "q3-forensics"
+    },
+    "s4": {
+      "description": "Q4 · Hands-on: how much autonomy has it earned",
+      "start": "q4-extremes"
+    },
+    "s5": {
+      "description": "Q5 · Release, operate, revoke",
+      "start": "q5-candidates"
+    },
+    "s6": {
+      "description": "Q6 · Handover and close",
+      "start": "q6-handover"
+    },
+    "s7": {
+      "description": "Appendix · where each idea exists today, and what to cite",
+      "start": "appx-stack"
+    }
   },
   "faces": {
-    "space-grotesk": {"family": "Space Grotesk", "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"},
-    "inter": {"family": "Inter", "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"},
-    "jetbrains-mono": {"family": "JetBrains Mono", "href": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap"}
+    "space-grotesk": {
+      "family": "Space Grotesk",
+      "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+    },
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+    },
+    "jetbrains-mono": {
+      "family": "JetBrains Mono",
+      "href": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap"
+    }
   },
   "designSystems": []
 }

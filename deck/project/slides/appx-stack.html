@@ -1,0 +1,18 @@
+<section id="appx-stack">
+<p class="eyebrow">APPENDIX A1 · TAKE IT TO WORK · SNAPSHOT 28 NOV 2026</p>
+<h2>Where each idea from today already exists</h2>
+<table class="ref">
+<tr class="head"><th style="width:20%">Workshop idea</th><th style="width:44%">What exists now</th><th style="width:36%">Maturity · what it does not do</th></tr>
+<tr><td><b>Evidence and release gate</b></td><td><a href="https://inspect.aisi.org.uk/">Inspect AI</a> · <a href="https://github.com/confident-ai/deepeval">DeepEval</a> · <a href="https://github.com/sierra-research/tau2-bench">τ²-bench</a> (pass^k) · <a href="https://code.claude.com/docs/en/claude-ship">Claude Ship</a> approvals</td><td>Open source · beta. Approving a PR is not approving a transaction.</td></tr>
+<tr><td><b>Policy outside the agent</b></td><td><a href="https://www.openpolicyagent.org/">OPA</a> · <a href="https://www.cedarpolicy.com/">Cedar</a> · <a href="https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy.html">Amazon Bedrock AgentCore Policy</a></td><td>CNCF graduated · sandbox · GA. Deterministic: home for invariants and DoA.</td></tr>
+<tr><td><b>Tool-call governance</b></td><td><a href="https://docs.langchain.com/langsmith/tool-gateway">LangSmith Tool Gateway</a> · <a href="https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/">Google semantic governance policies</a></td><td>Beta · preview. Google’s is an LLM judge: in front of hard rules, never instead.</td></tr>
+<tr><td><b>Identity and the executor’s token</b></td><td><a href="https://learn.microsoft.com/en-us/entra/agent-id/what-is-microsoft-entra-agent-id">Microsoft Entra Agent ID</a> · <a href="https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization">MCP authorization</a> · <a href="https://temporal.io/">Temporal</a></td><td>Available · spec · open source. OAuth alone does not isolate the executor’s token.</td></tr>
+<tr><td><b>Observe and revoke</b></td><td><a href="https://github.com/open-telemetry/semantic-conventions-genai">OpenTelemetry GenAI</a> · <a href="https://argoproj.github.io/rollouts/">Argo Rollouts</a> · <a href="https://github.com/GenAI-Security-Project/agent-control-standard">OWASP Agent Control Standard</a></td><td>Development · graduated · v0.1. A rollback is not a revocation of authority.</td></tr>
+</table>
+<div class="row" style="align-items:center; gap:32px">
+<img src="/_blob/16647899604bea9cf37cae6e68d5a48e" alt="QR code linking to docs/LANDSCAPE.md in the field kit repository" style="width:120px; height:120px; object-fit:contain">
+<p class="small" style="flex:1">None of these gives you transaction-bound approvals, an atomic exposure cap or the evidence for your own limit: you still build those. Full list, kept current: docs/LANDSCAPE.md.</p>
+</div>
+<div class="footer"><p>From public documentation · not endorsements or benchmarks</p><div class="pg"></div></div>
+<aside>Reference slide: point at it for 30 seconds, do not teach it. The message: every box in today's architecture has an open-source or commercial home already, so the work is wiring and evidence, not invention. Two warnings to say out loud: an LLM judge (Google's semantic governance) is probabilistic and belongs in front of deterministic invariants; and rolling back a deployment is not the same as taking authority away from an agent. Claude Ship's approval agent is the "who gates the gatekeeper" example from Q5: Anthropic's own docs start it in observe mode.</aside>
+</section>

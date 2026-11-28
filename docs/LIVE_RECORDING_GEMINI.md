@@ -29,7 +29,7 @@ Open [record_live_gemini.ipynb](https://colab.research.google.com/github/AI-Laun
 ### In a terminal
 
 ```bash
-pip install google-genai
+uv sync --group live        # or: pip install google-genai  (local setup: README, 'Run it locally with uv')
 export GEMINI_API_KEY=...
 python scripts/record_live_gemini.py --estimate                 # plan: requests, minutes, days; no API calls
 python scripts/record_live_gemini.py --max-runs 1               # smoke test: about 4 requests

@@ -15,7 +15,7 @@ Use this guide with `notebooks/workshop_instructor.ipynb` (every answer filled i
 | Two days before | Ask the organisers for: tables (not theatre rows), power strips, Wi-Fi that allows `colab.research.google.com` and `github.com` | Colab needs both |
 | Two days before | Print the QR codes in `deck/qr-colab-workshop.png` on table cards (one per table) | People scan faster from a card than from a far slide |
 | Optional | Record real model runs with a free Gemini key (`docs/LIVE_RECORDING_GEMINI.md`) | Lets you answer "but what does a real model do?" with your own numbers |
-| The morning | Open the deck, the instructor notebook (already run once) and the GitHub repo in three tabs | Fallbacks are one click away |
+| The morning | In **one Chrome window**: the deck (Present mode), the workshop notebook in Colab, the instructor notebook (already run once) and the repo, as tabs. Switch with Ctrl+Tab. Put `deck/Evidence-Before-Autonomy.pdf` on a USB stick | Fallbacks are one click away; the projector never leaves the browser |
 
 **If the venue Wi-Fi blocks Colab:** people can follow on the projected instructor notebook in pairs; the decisions (the navigator's job) still work without a laptop. Anyone with Python can also `git clone` and run locally (README).
 
@@ -27,14 +27,14 @@ The slide numbers are the deck's. "Cut" says what to drop if you are behind; eve
 
 | Min | Slides | Stage | You do | Room does | Checkpoint | Cut if late |
 |---|---|---|---|---|---|---|
-| 0–2 | 1–2 | Open | Introduce; everyone scans the QR and runs **Setup** | Pairs form: driver, navigator | Hands up: "Setup printed *ready*" | — |
-| 2–6 | 3–4 | **Q1** Incident | Show trace T1; take the vote; reveal the prompt | Vote: model / tool / policy / architecture | Most voted "model" | Skip the prompt slide, say the line |
-| 6–13 | 5–7 | **Q2** Architecture | Agent / PEP / executor; three gates; DoA matrix | Run the "what can the agent touch" cell; navigator answers the DoA question | Someone says "it holds no credential" | Gates slide (6) as one sentence |
-| 13–24 | 8–10 | **Q3** Forensics (hands-on) | Walk the room; at 4 min stuck pairs use `solutions.test_for(...)` | Notebook deals each pair a set of 2 traces; name the rule; write a ~5-line test; run it | At 22 min: two pairs read their finding aloud | Pairs do one trace, not two |
-| 24–38 | 11–15 | **Q4** Authority (hands-on) | Baselines; three tests; "zero failures is not zero risk"; adversarial suite; race and timeout | Navigators tune costs and caps; run the attack and the two demos | At 36 min: one navigator defends a limit to "the CFO" (you) | Show race and timeout from the front instead of pairs running them |
-| 38–50 | 16–20 | **Q5** Release | Navigators decide **before** the reveal; pass^k; the CI block; the canary; 60-second "who gates the gatekeeper?" | Decide deploy / restrict / block; run the reveal | Show of hands on cand-B before reveal | pass^k (17) in one sentence; gatekeeper (20) in one sentence |
-| 50–57 | 21 | **Q6** Handover | The decision record: what writes itself vs what needs a human | Fill the human fields | One pair reads their kill switch line | Make it take-home |
-| 57–60 | 22–23 | Close | Thesis; four judgements; Monday-morning actions; repo QR | Scan the repo QR | — | Never cut the thesis |
+| 0–3 | 1–3 | Open | Introduce; **the setting** (slide 2: the agent, the contract rule, judgement vs transaction); **your brief** (slide 3); everyone scans the QR and runs **Setup** | Pairs form: driver, navigator | Hands up: "Setup printed *ready*" | Setting slide in 40 seconds: the four steps and the exclusion rule only |
+| 3–6 | 4–5 | **Q1** Incident | Show trace T1; take the vote; reveal the prompt | Vote: model / tool / policy / architecture | Most voted "model" | Skip the prompt slide, say the line |
+| 6–13 | 6–9 | **Q2** Architecture | Agent / PEP / executor; three gates; DoA matrix; **the two candidate fixes and the two suites** (slide 9) | Run the "what can the agent touch" cell; navigator answers the DoA question and writes a gut call on A vs B | Someone says "it holds no credential" | Gates slide (7) as one sentence |
+| 13–24 | 10–12 | **Q3** Forensics (hands-on) | Walk the room; at 4 min stuck pairs use `solutions.test_for(...)` | Notebook deals each pair a set of 2 traces; name the rule; write a ~5-line test; run it | At 22 min: two pairs read their finding aloud | Pairs do one trace, not two |
+| 24–38 | 13–17 | **Q4** Authority (hands-on) | Baselines; three tests; "zero failures is not zero risk"; adversarial suite; race and timeout | Navigators tune costs and caps; run the attack and the two demos | At 36 min: one navigator defends a limit to "the CFO" (you) | Show race and timeout from the front instead of pairs running them |
+| 38–50 | 18–22 | **Q5** Release | Navigators decide **before** the reveal (compare with their slide-9 gut call); pass^k; the CI block; the canary; 60-second "who gates the gatekeeper?" | Decide deploy / restrict / block; run the reveal | Show of hands on cand-B before reveal | pass^k (19) in one sentence; gatekeeper (22) in one sentence |
+| 50–57 | 23 | **Q6** Handover | The decision record: what writes itself vs what needs a human | Fill the human fields | One pair reads their kill switch line | Make it take-home |
+| 57–60 | 24–27 | Close | Thesis; four judgements; Monday-morning actions; repo QR; **appendix A1–A2** shown for 30 seconds (where each idea exists today; what to cite) | Scan the repo QR | — | Never cut the thesis; the appendix is for reading later |
 
 **45-minute version:** merge Q1 into Q2 (3 min), Stage 3 with one trace per pair (8 min), Q5 shown from the front (8 min), Q6 as take-home.
 
@@ -59,7 +59,7 @@ The slide numbers are the deck's. "Cut" says what to drop if you are behind; eve
 | "Clopper–Pearson on a curated suite?" | It is an illustrative bound and assumes the suite is representative of real tickets. That assumption belongs in the decision record's "not covered" field. |
 | "Why not let an LLM judge enforce the limit?" | Hard constraints belong in deterministic code. Model judges are for qualities like groundedness, never for money. |
 | "Can a human approval override everything?" | It lifts the *autonomy* limits only. The mandatory ceilings (entitlement, approval limit) run first and cannot be lifted. Approvals are single-use and bound to one exact transaction. |
-| "Which vendor product does this?" | Several now sell pieces (approvers, gateways, policy engines). The method is vendor-neutral; the gatekeeper itself must earn its rung. |
+| "Which vendor product does this?" | Appendix A1 and `docs/LANDSCAPE.md`: policy engines (OPA, Cedar, AgentCore Policy), tool gateways (LangSmith Tool Gateway, Google semantic governance), identity (Entra Agent ID, MCP authorization), approvers (Claude Ship). None gives you transaction-bound approvals, atomic caps or your own evidence. The method is vendor-neutral; the gatekeeper itself must earn its rung. |
 | "How do I start Monday?" | Export 50 real traces; write down your agent's rung and the evidence for it; move one limit out of a prompt into code that fails closed. |
 
 ---
@@ -82,7 +82,7 @@ You cannot rehearse with a group, so rehearse alone, twice, with a timer.
 | Colab is slow to start | Talk through Q1 while it starts; nobody needs code until Q2 |
 | A pair is lost mid-stage | "Re-run Setup, then jump to the stage we are on": every stage is self-contained |
 | A pair's Stage 3 test errors | `my_test = solutions.test_for(TRACE)` and move on |
-| Projector or slides fail | Teach from the instructor notebook; every number on a slide is in it |
+| Projector or slides fail | Open `deck/Evidence-Before-Autonomy.pdf` (offline), or teach from the instructor notebook; every number on a slide is in it |
 | Running 5 minutes late at minute 38 | Do Q5 from the front; Q6 becomes take-home |
 
 ---

@@ -5,3 +5,5 @@ jupyter
 pytest
 # Only needed to record real agent runs with Gemini (scripts/record_live_gemini.py)
 google-genai
+# For VS Code / local Jupyter kernels (Colab already has it). Prefer `uv sync` locally; see README.
+ipykernel

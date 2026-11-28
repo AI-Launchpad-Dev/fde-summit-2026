@@ -104,3 +104,16 @@ tr.hl { background: #F6E7C1; }
 /* arrival motion */
 .rise { animation: rise 600ms ease both; animation-delay: calc(var(--i, 0) * 120ms); }
 @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+
+/* process flow (the setting) */
+.flow { display: flex; gap: 24px; align-items: stretch; }
+.step { flex: 1; background: var(--paper); border: 2px solid #E2DCCD; border-top: 8px solid var(--mist); border-radius: 12px; padding: 24px 28px; display: flex; flex-direction: column; gap: 10px; }
+.step.hot { border-top-color: var(--deny); }
+.step .k { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 24px; color: var(--amber-ink); }
+.step .v { font-size: 26px; line-height: 1.35; color: var(--slate); }
+
+/* reference tables in the appendix */
+table.ref { font-size: 24px; color: var(--ink); width: 100%; }
+table.ref td, table.ref th { padding: 6px 12px; vertical-align: top; text-align: left; }
+table.ref a { color: var(--allow); text-decoration: underline; }
+.mat { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 24px; color: var(--slate); }

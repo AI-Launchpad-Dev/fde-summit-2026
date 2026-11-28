@@ -7,3 +7,4 @@ fixtures/cassettes/.*.quota.json
 fixtures/cassettes/*.tmp
 fixtures/cassettes/offline-rehearsal.json
 .env
+.venv/

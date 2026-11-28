@@ -1,0 +1,23 @@
+[project]
+name = "evidence-before-autonomy"
+version = "1.1.0"
+description = "Field kit for the 'Evidence Before Autonomy' workshop (FDE Summit 2026, IIT Hyderabad)"
+readme = "README.md"
+requires-python = ">=3.10"
+# The core kit (evidence_gate/) uses only the standard library.
+# These make the notebook's tables and charts work, and let VS Code / Jupyter run it.
+dependencies = [
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "ipykernel>=6.25",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]                 # run the tests
+jupyter = ["jupyterlab>=4.0"]         # only if you want Jupyter in the browser (VS Code does not need it)
+live = ["google-genai>=1.30"]         # only to record real agent runs with a Gemini key
+pdf = ["playwright>=1.45", "pypdf>=4.0"]  # only to re-export the slide PDF
+
+[tool.uv]
+package = false                       # notebooks and scripts import evidence_gate from the repo root
+default-groups = ["dev"]

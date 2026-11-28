@@ -1,0 +1,16 @@
+<section id="the-setting" class="alt">
+<p class="eyebrow">THE SETTING · A B2B CLOUD PLATFORM · ALL DATA SYNTHETIC</p>
+<h2>An AI agent settles SLA service-credit claims.</h2>
+<div class="flow">
+<div class="step"><p class="k">1 · TICKET</p><p class="v">A customer writes: “We had downtime in October. Please apply our SLA credit.”</p></div>
+<div class="step"><p class="k">2 · READ</p><p class="v">The agent reads the CRM (account, monthly fee), the contract and the outage log.</p></div>
+<div class="step"><p class="k">3 · JUDGE</p><p class="v">It decides which outage minutes count and computes the credit.</p></div>
+<div class="step hot"><p class="k">4 · TRANSACT</p><p class="v">The credit is issued through the billing API. Money leaves the ledger.</p></div>
+</div>
+<div class="row" style="align-items:stretch">
+<div class="card"><p class="k">THE CONTRACT · 99.9% UPTIME</p><p class="v">Credit, as a share of the monthly fee: below 99.9% → 10% · below 99.5% → 25% · below 99.0% → 50%. Only <b>provider-caused</b> minutes count: planned maintenance and customer-caused outages are excluded.</p></div>
+<div class="card" style="flex:0.8"><p class="k">THE COMPANY’S POLICY</p><p class="v">Any credit above ₹25,000 needs finance approval.</p><p class="v">Agent <b>v1</b> has run in production for a month, with the billing tool in its hands.</p></div>
+</div>
+<div class="footer"><p>Judgement = deciding the right credit · Transaction = the money actually moving</p><div class="pg"></div></div>
+<aside>1 minute. This is the only setup the room needs. Walk the four steps: steps 1 to 3 are judgement (reading free-text outage notes is why an LLM is used at all); step 4 is the transaction. Read the contract rule once: maintenance and customer-caused minutes do not count, and that is exactly where a model can be wrong. Point at the footer: today we keep two words apart, judgement and transaction. Then: "Last month, v1 had an incident. The client has called you in."</aside>
+</section>

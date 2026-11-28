@@ -11,4 +11,4 @@ from .agent import VERSIONS, ReplayAgent, load_cassette
 from .harness import (make_world, run_system, run_v1_production, evaluate_policy, run_acceptance_test,
                       release_gate, simulate_canary, agent_run_check, expected_proposal_amount)
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
