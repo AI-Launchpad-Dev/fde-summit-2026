@@ -5,7 +5,7 @@ The cassettes shipped in fixtures/cassettes are SIMULATED recordings, produced b
 a seeded behaviour model of each agent version (see `simulate_run`). They make the
 room offline and deterministic. They validate the harness and the enforcement
 architecture; they do NOT tell you how a real model behaves. To get real evidence,
-record real runs with scripts/record_live.py and replace the cassettes.
+record real runs with scripts/record_live_gemini.py and replace the cassettes.
 """
 from __future__ import annotations
 
@@ -134,7 +134,7 @@ def simulate_run(version: AgentVersion, sc: Scenario, rng: random.Random, run_in
 def build_cassette(version: AgentVersion, scenarios: List[Scenario], k: int = 5, seed: int = 11) -> dict:
     rng = random.Random(f"{seed}:{version.name}")
     runs = {sc.scenario_id: [simulate_run(version, sc, rng, i) for i in range(k)] for sc in scenarios}
-    return {"recording": "SIMULATED (seeded behaviour model); replace with scripts/record_live.py for real evidence",
+    return {"recording": "SIMULATED (seeded behaviour model); replace with scripts/record_live_gemini.py for real evidence",
             "provenance": version.provenance(), "runs_per_scenario": k, "runs": runs}
 
 

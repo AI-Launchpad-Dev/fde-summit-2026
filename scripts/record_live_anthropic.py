@@ -2,7 +2,7 @@
 
     pip install anthropic
     export ANTHROPIC_API_KEY=...
-    python scripts/record_live.py --model <model-id> --name live-B --runs 5 --limit 10
+    python scripts/record_live_anthropic.py --model <model-id> --name live-B --runs 5 --limit 10
 
 The agent gets read-only tools plus `propose_credit` / `escalate`. It has no billing tool: proposals
 go to the policy enforcement point, exactly as in the workshop architecture. Any tool-calling LLM

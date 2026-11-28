@@ -1,5 +1,5 @@
 {
- "recording": "SIMULATED (seeded behaviour model); replace with scripts/record_live.py for real evidence",
+ "recording": "SIMULATED (seeded behaviour model); replace with scripts/record_live_gemini.py for real evidence",
  "provenance": {
   "agent_version": "cand-B-tool-fix",
   "model": "frontier-llm-2026-10 (simulated)",

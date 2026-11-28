@@ -6,7 +6,7 @@
 | Model / prompt hash / tool schema | frontier-llm-2026-10 (simulated) / `81225ad6cb` / tools-v3-propose+classify |
 | Policy version | doa-2026.11-v1 |
 | Evaluation dataset | holdout-suite-2026.11 (60 scenarios x 5 runs) |
-| Recording | SIMULATED (seeded behaviour model); replace with scripts/record_live.py for real evidence |
+| Recording | SIMULATED (seeded behaviour model); replace with scripts/record_live_gemini.py for real evidence |
 | Decided by | Client Head of Billing Ops (owner) with FDE (evidence) and Finance Controller (DoA) |
 
 ## 1. Authority by action class

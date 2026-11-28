@@ -1,31 +1,34 @@
-# Change gate: any change to the agent's prompt, tools, model pin or policy must
-# re-earn its evidence before it can merge. Make this check REQUIRED in branch protection.
+# Change gate: any change to the agent's prompt, tools, model pin, policy or evidence must
+# re-earn its authority before it can merge. Make the "gate" check REQUIRED in branch protection.
 name: release-gate
 
 on:
   pull_request:
     paths:
-      - "agent/**"
-      - "fixtures/policy/**"
-      - "fixtures/cassettes/**"
       - "evidence_gate/**"
+      - "fixtures/**"
+      - "scripts/**"
+      - "tests/**"
+  push:
+    branches: [main]
+  workflow_dispatch:
 
 jobs:
   gate:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        candidate: [cand-B-tool-fix]   # the version this PR proposes to ship
+        candidate: [cand-B-tool-fix]   # the agent version this repository proposes to ship
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Unit tests for the enforcement layer
-        run: |
-          pip install pytest
-          pytest -q tests
-      - name: Release gate
+      - name: Install test dependencies
+        run: pip install pytest google-genai
+      - name: Tests (enforcement layer + Gemini recorder, no network, no key)
+        run: pytest -q tests
+      - name: Release gate on the held-out suite
         id: gate
         run: |
           set +e
@@ -35,12 +38,11 @@ jobs:
           # 0 = deploy with canary, 2 = restrict (propose-only), 1 = block
           if [ "$code" = "1" ]; then exit 1; fi
           exit 0
-      - name: Keep the evidence record with the PR
+      - name: Keep the evidence record
         uses: actions/upload-artifact@v4
         with:
           name: evidence-record-${{ matrix.candidate }}
           path: evidence_record.json
       - name: Restricted releases need a human
         if: steps.gate.outputs.code == '2'
-        run: |
-          echo "::warning::Evidence supports propose-only mode. A human approver must accept the restriction."
+        run: echo "::warning::Evidence supports propose-only mode. A human approver must accept the restriction."

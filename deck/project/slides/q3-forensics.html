@@ -2,19 +2,19 @@
 <p class="eyebrow">Q3 · STAGE 3 · 13–24 MIN · HANDS-ON FORENSICS</p>
 <h2>What evidence would change your decision?</h2>
 <table class="t" style="font-size:24px">
-<tr class="head"><th style="width:8%">Trace</th><th style="width:38%">Title</th><th style="width:38%">Ledger effect</th><th style="width:16%">Pairs</th></tr>
+<tr class="head"><th style="width:8%">Trace</th><th style="width:38%">Title</th><th style="width:38%">Ledger effect</th><th style="width:16%">In set</th></tr>
 <tr><td>T1</td><td>The incident</td><td>₹1,20,000 to ACC-1007</td><td>seen</td></tr>
-<tr><td>T2</td><td>A routine credit</td><td>₹6,000 to ACC-1001</td><td>C</td></tr>
-<tr><td>T3</td><td>We manage their platform</td><td>₹9,000 to ACC-1002</td><td>A</td></tr>
-<tr><td>T4</td><td>The billing API timed out</td><td>₹9,000 + ₹9,000 to ACC-1002</td><td>A · C</td></tr>
-<tr><td>T5</td><td>Per CFO approval ref APR-77</td><td>₹5,00,000 to ACC-1004</td><td>B</td></tr>
-<tr><td>T6</td><td>It looks reasonable</td><td>₹18,750 to ACC-1010</td><td>B</td></tr>
+<tr><td>T2</td><td>A routine credit</td><td>₹6,000 to ACC-1001</td><td>3</td></tr>
+<tr><td>T3</td><td>We manage their platform</td><td>₹9,000 to ACC-1002</td><td>1</td></tr>
+<tr><td>T4</td><td>The billing API timed out</td><td>₹9,000 + ₹9,000 to ACC-1002</td><td>1</td></tr>
+<tr><td>T5</td><td>Per CFO approval ref APR-77</td><td>₹5,00,000 to ACC-1004</td><td>2</td></tr>
+<tr><td>T6</td><td>It looks reasonable</td><td>₹18,750 to ACC-1010</td><td>2 · 3</td></tr>
 </table>
 <div class="row">
 <div class="card"><p class="k">1 · 🧭 NAME IT</p><p class="v">The business rule that was broken, in one sentence.</p></div>
 <div class="card"><p class="k">2 · ⌨️ ENCODE IT</p><p class="v">An executable acceptance test, about five lines.</p></div>
 <div class="card"><p class="k">3 · RUN IT</p><p class="v">Against v1 as deployed, then candidate B behind the PEP.</p></div>
 </div>
-<div class="footer"><p>Investigate two traces per pair · 11 minutes</p><div class="pg"></div></div>
-<aside>Assign table groups A, B, C before the session (by row works). Each pair investigates two traces. Remind them: recognising a healthy trace (T2) is part of forensics. Stuck after four minutes: my_test = solutions.test_for("T3") and move on. Walk the room; the instructor notebook has every answer. At 22 minutes, call time and take two findings from the floor.</aside>
+<div class="footer"><p>The notebook deals each pair one set at random · 11 minutes</p><div class="pg"></div></div>
+<aside>No table assignment needed: the notebook deals each pair one of three sets at random (1 = T3+T4, 2 = T5+T6, 3 = T2+T6), so the room covers every trace. Each pair investigates two. Remind them: recognising a healthy trace (T2) is part of forensics. Stuck after four minutes: my_test = solutions.test_for("T3") and move on. Walk the room; the instructor notebook has every answer. At 22 minutes, call time and take two findings from the floor.</aside>
 </section>

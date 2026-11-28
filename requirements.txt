@@ -1,4 +1,7 @@
-# core kit uses only the standard library
+# The core kit uses only the Python standard library. These make the notebooks nicer and run the tests.
 pandas
 matplotlib
+jupyter
 pytest
+# Only needed to record real agent runs with Gemini (scripts/record_live_gemini.py)
+google-genai

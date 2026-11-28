@@ -3,3 +3,7 @@ __pycache__/
 .ipynb_checkpoints/
 evidence_record.json
 .pytest_cache/
+fixtures/cassettes/.*.quota.json
+fixtures/cassettes/*.tmp
+fixtures/cassettes/offline-rehearsal.json
+.env
