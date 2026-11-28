@@ -2,12 +2,12 @@
 <p class="eyebrow">Q5 · IS PASSING ONCE EVIDENCE?</p>
 <h2>Passing once is not reliability.</h2>
 <div class="row" style="align-items:stretch">
-<div class="card"><p class="k">IF RUNS WERE INDEPENDENT COINS</p><p class="big">0.9⁵ = 59%</p><p class="v">An agent right 90% of the time passes five runs in a row only 59% of the time.</p></div>
+<div class="card"><p class="k">IF RUNS WERE INDEPENDENT COINS</p><p class="big">0.9⁵ = 59%</p><p class="v">An agent right 90% of the time passes five runs in a row only 59% of the time. k = 2: 81% · k = 10: 35%.</p></div>
 <div class="card"><p class="k">CAND-B, MEASURED</p>
 <div class="row" style="gap:24px"><div class="col" style="gap:4px; flex:1"><p class="big" style="font-size:72px">95.1%</p><p class="bigcap">pass^5 predicted from pass@1 = 99.0%</p></div><div class="col" style="gap:4px; flex:1"><p class="big" style="font-size:72px; color:#1F5C99">98.3%</p><p class="bigcap">pass^5 observed</p></div></div>
 <p class="v">Every failure sits on one ticket, misread on 3 of 5 runs.</p></div>
 </div>
-<p class="statement" style="font-size:56px">Independence is an assumption. Check it before you multiply.</p>
+<p class="statement" style="font-size:56px">Averages hide hard tickets. Count failures per scenario, not per run.</p>
 <div class="footer"><p>pass_at_1() · pass_hat_k() · failing scenario ROUT-035</p><div class="pg"></div></div>
-<aside>Two minutes, no lab. Failures cluster on hard inputs, so they are correlated, and the coin-flip arithmetic is wrong in both directions: here it over-predicts failures; elsewhere a cluster of correlated failures will under-predict them. This is also why the gate counts a scenario as failed if any of its runs fails, and bounds the failure rate over scenarios, not over runs.</aside>
+<aside>Two minutes, no lab. pass@1 is average single-run success; pass^k is the chance a task succeeds on every one of k runs, the reliability a customer feels. If runs were independent, pass^k = p^k, and it falls fast. Candidate B: 3 failed runs out of 300, so pass@1 is 99.0%, and independence predicts pass^5 of 95.1%. Measured: 98.3%, because all three failures sit on one difficult ticket, misread on 3 of 5 runs, and 59 of 60 scenarios pass every run. The lesson is not that correlation improves reliability; it is that an aggregate success rate hides differences in difficulty, and the coin-flip arithmetic can be wrong in either direction. That is why the gate counts a scenario as failed if any of its runs fails, and bounds the failure rate over scenarios, not runs.</aside>
 </section>

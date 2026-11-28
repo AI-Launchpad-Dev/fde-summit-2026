@@ -1,0 +1,21 @@
+<section id="q4-derive">
+<p class="eyebrow">Q4 · SOLVING THE INEQUALITY FOR THE AMOUNT</p>
+<h2>Where candidate B’s ₹16,500 limit comes from</h2>
+<div class="row" style="align-items:stretch">
+<div class="card" style="flex:1.05"><p class="k">THE INPUTS · ILLUSTRATIVE</p>
+<table class="t" style="font-size:26px">
+<tr class="head"><th style="width:20%">Term</th><th style="width:58%">Meaning</th><th style="width:22%">Value</th></tr>
+<tr><td>p_U</td><td>95% upper bound on failure rate (1 of 60)</td><td>7.66%</td></tr>
+<tr><td>L_wrong</td><td>Loss if a ₹A credit is wrong (60% lost + ₹5,000)</td><td>0.6A + ₹5,000</td></tr>
+<tr><td>C_review</td><td>15 min of a ₹2,400/hour reviewer</td><td>₹600</td></tr>
+<tr><td>C_delay</td><td>Cost of the customer waiting</td><td>₹400</td></tr>
+<tr><td>p_human</td><td>Residual human error</td><td>1%</td></tr>
+</table></div>
+<div class="card" style="flex:0.95; border-color:#E0A526"><p class="k">THE ALGEBRA</p>
+<p class="mono" style="font-size:26px; line-height:1.6">p_U·L &lt; C_review + C_delay + p_human·L<br>(p_U − p_human) · L &lt; ₹1,000<br>(0.0766 − 0.01)(0.6A + 5,000) &lt; 1,000<br>0.6A + 5,000 &lt; 15,006<br>A &lt; ₹16,677 → <b>₹16,500</b></p>
+<p class="v">Rounded down to the nearest ₹500. Never above the ₹2,00,000 approval limit.</p></div>
+</div>
+<p class="statement" style="font-size:52px">Nobody typed ₹16,500. Evidence and costs did.</p>
+<div class="footer"><p>CostModel.derived_auto_limit() · the sensitivity table in the notebook moves it from ₹4,000 to ₹63,000</p><div class="pg"></div></div>
+<aside>The intellectual reveal of Q4; 1 minute, or one sentence if late. Walk the inputs top to bottom, then the algebra. Because a human also errs (p_human), automation only needs to beat the human path, not be perfect, which is why the left side shrinks to (p_U − p_human). Contrast with v1: ₹25,000 was typed into a prompt and nobody knows where it came from. Two warnings for senior people: these costs are illustrative, and the notebook's sensitivity table shows the limit moving from ₹4,000 to ₹63,000 as recovery and review time change; and expected-loss reasoning never overrides a non-negotiable constraint (safety, privacy, regulation). That is why it is the third test, after invariants and evidence.</aside>
+</section>

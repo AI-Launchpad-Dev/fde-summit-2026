@@ -15,7 +15,9 @@
   "cover": "cover",
   "order": [
     "cover",
+    "big-picture",
     "the-setting",
+    "the-contract",
     "how-we-work",
     "q1-incident",
     "q1-prompt",
@@ -28,6 +30,7 @@
     "q3-invariant-or-eval",
     "q4-extremes",
     "q4-three-tests",
+    "q4-derive",
     "q4-zero-failures",
     "q4-attack",
     "q4-distributed",
@@ -44,7 +47,7 @@
   ],
   "sections": {
     "s1": {
-      "description": "Setting, brief and Q1 · the incident: right judgement, wrong transaction",
+      "description": "Big picture, setting, contract, brief and Q1 · the incident: right judgement, wrong transaction",
       "start": "cover"
     },
     "s2": {

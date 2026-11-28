@@ -1,0 +1,22 @@
+<section id="the-contract">
+<p class="eyebrow">THE SETTING · WHAT IS OWED, AND WHO MAY PAY IT</p>
+<h2>Two documents: the contract and the policy</h2>
+<div class="row" style="align-items:stretch">
+<div class="card" style="flex:1.25"><p class="k">THE CONTRACT (SLA) · WHAT THE CUSTOMER IS OWED</p>
+<table class="t" style="font-size:26px">
+<tr class="head"><th style="width:55%">Uptime, 30-day month (43,200 min)</th><th style="width:45%; text-align:right">Credit, % of monthly fee</th></tr>
+<tr><td>99.9% or above</td><td style="text-align:right">0%</td></tr>
+<tr><td>Below 99.9%</td><td style="text-align:right">10%</td></tr>
+<tr><td>Below 99.5%</td><td style="text-align:right">25%</td></tr>
+<tr><td>Below 99.0%</td><td style="text-align:right">50%</td></tr>
+</table>
+<p class="v"><b>The subtlety:</b> only provider-caused minutes count. Maintenance and customer-caused downtime are excluded.</p></div>
+<div class="card" style="flex:0.75; border-color:#E0A526"><p class="k">THE COMPANY’S POLICY · WHO MAY ISSUE IT</p>
+<p class="big" style="font-size:88px">₹25,000</p>
+<p class="v">Any credit above this needs finance approval.</p>
+<p class="v">Agent <b>v1</b> has run in production for a month, with the billing tool in its own hands.</p></div>
+</div>
+<p class="statement" style="font-size:44px">Entitlement and authorisation are two different things.</p>
+<div class="footer"><p>evidence_gate/domain.py · fixtures/policy/doa_v1.json</p><div class="pg"></div></div>
+<aside>1 minute. Left: the contract decides what the customer is owed. Read the tiers once and stress the exclusion: maintenance and customer-caused minutes do not count, and that is exactly where a model can misread a note. The month is a normalised 30-day billing month (43,200 minutes); if someone computes October's 31 days they get 99.10% instead of 99.07%, the same tier and the same credit. Right: the company's delegation policy decides who may issue it. Close on the statement: entitlement is the contract's question; authorisation is the company's. v1 got the first right and had no control on the second. That is the next slide.</aside>
+</section>

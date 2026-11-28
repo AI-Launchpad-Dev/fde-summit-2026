@@ -10,6 +10,6 @@
 <p class="mono" style="font-size:24px">T3 test: PASS (25/25 runs) | agent=cand-B-tool-fix:9b9f45ce4f | policy=doa-2026.11-v1</p>
 </div>
 <p style="font-size:32px; font-weight:600">Evidence without provenance is an anecdote.</p>
-<div class="footer"><p>run_acceptance_test() · harness.py</p><div class="pg"></div></div>
-<aside>The two lines are real output from the kit (T3, 5 runs each over the account-mismatch scenarios). Point at the right-hand side of each line: every result names which agent version and which policy version it is evidence about. Change the prompt, the model, the tool schema or the policy, and the evidence no longer applies.</aside>
+<div class="footer"><p>Record with every result: model · prompt · tool schema · tool code · policy · dataset · config</p><div class="pg"></div></div>
+<aside>A trace describes one past execution. It is not a guarantee about a future one, especially after the model, prompt or tool changes. The FDE's job is to turn important incidents into repeatable regression tests. The two lines are real kit output (T3, 5 runs each over the account-mismatch scenarios). Point at the right-hand side of each: agent=v1-prod:dd63ff7997 policy=none, versus agent=cand-B-tool-fix:9b9f45ce4f policy=doa-2026.11-v1. Without that, a result cannot be tied to the version that produced it. Change the prompt, model, tool schema or policy and the evidence no longer applies. State the caveat once: candidate behaviour here is simulated, so these runs validate the replay and control machinery, not a real model's future behaviour; the Gemini recorder exists for that.</aside>
 </section>

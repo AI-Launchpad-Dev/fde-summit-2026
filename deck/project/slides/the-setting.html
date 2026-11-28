@@ -1,16 +1,20 @@
 <section id="the-setting" class="alt">
 <p class="eyebrow">THE SETTING · A B2B CLOUD PLATFORM · ALL DATA SYNTHETIC</p>
-<h2>An AI agent settles SLA service-credit claims.</h2>
-<div class="flow">
-<div class="step"><p class="k">1 · TICKET</p><p class="v">A customer writes: “We had downtime in October. Please apply our SLA credit.”</p></div>
-<div class="step"><p class="k">2 · READ</p><p class="v">The agent reads the CRM (account, monthly fee), the contract and the outage log.</p></div>
-<div class="step"><p class="k">3 · JUDGE</p><p class="v">It decides which outage minutes count and computes the credit.</p></div>
-<div class="step hot"><p class="k">4 · TRANSACT</p><p class="v">The credit is issued through the billing API. Money leaves the ledger.</p></div>
+<h2>What the agent does</h2>
+<div class="loop">
+<div class="row" style="gap:0; align-items:stretch">
+<div class="node"><h3>1 · Customer ticket</h3><p class="v">“We had downtime in October. Please apply our SLA credit.”</p></div>
+<div class="hgap"><x-shape kind="arrow-right"></x-shape></div>
+<div class="node"><h3>2 · Read context</h3><p class="v">CRM (account, monthly fee), the contract, the outage log</p></div>
 </div>
-<div class="row" style="align-items:stretch">
-<div class="card"><p class="k">THE CONTRACT · 99.9% UPTIME</p><p class="v">Credit, as a share of the monthly fee: below 99.9% → 10% · below 99.5% → 25% · below 99.0% → 50%. Only <b>provider-caused</b> minutes count: planned maintenance and customer-caused outages are excluded.</p></div>
-<div class="card" style="flex:0.8"><p class="k">THE COMPANY’S POLICY</p><p class="v">Any credit above ₹25,000 needs finance approval.</p><p class="v">Agent <b>v1</b> has run in production for a month, with the billing tool in its hands.</p></div>
+<div class="row" style="gap:0; justify-content:flex-end"><div class="vgap"><x-shape kind="arrow-down"></x-shape></div></div>
+<div class="row" style="gap:0; align-items:stretch">
+<div class="node hot"><h3>4 · Execute credit</h3><p class="v">Billing API call. Money leaves the ledger: the <b>transaction</b>.</p></div>
+<div class="hgap"><x-shape kind="arrow-left"></x-shape></div>
+<div class="node"><h3>3 · Judge entitlement</h3><p class="v">Which outage minutes count? What credit is owed? The <b>judgement</b>.</p></div>
 </div>
+</div>
+<p class="lede"><b>Why an LLM at all?</b> Outage notes are free text: “Customer pushed a misconfigured firewall rule…”, “Emergency patch applied during the maintenance window after a provider-side fault…”. Deciding who caused each one is interpretation. After that, the arithmetic can be deterministic.</p>
 <div class="footer"><p>Judgement = deciding the right credit · Transaction = the money actually moving</p><div class="pg"></div></div>
-<aside>1 minute. This is the only setup the room needs. Walk the four steps: steps 1 to 3 are judgement (reading free-text outage notes is why an LLM is used at all); step 4 is the transaction. Read the contract rule once: maintenance and customer-caused minutes do not count, and that is exactly where a model can be wrong. Point at the footer: today we keep two words apart, judgement and transaction. Then: "Last month, v1 had an incident. The client has called you in."</aside>
+<aside>1 minute. Walk the loop clockwise. Steps 2 and 3 are why an agent is used at all: the outage log is free text, and deciding whether an outage was the provider's fault, planned maintenance, or caused by the customer is interpretation. Once that is decided, computing the credit is plain arithmetic and should be deterministic. Point at the footer: today we keep two words apart. Judgement is deciding the right credit (step 3). Transaction is the money actually moving (step 4). The whole workshop lives in the gap between them.</aside>
 </section>

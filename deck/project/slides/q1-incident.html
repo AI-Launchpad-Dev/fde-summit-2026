@@ -1,14 +1,26 @@
 <section id="q1-incident" class="alt">
-<p class="eyebrow">Q1 · STAGE 1 · 3–6 MIN · THE INCIDENT · TICKET LARG-023, OCTOBER</p>
+<p class="eyebrow">Q1 · STAGE 1 · 4–7 MIN · THE INCIDENT · CHARMINAR MEDIA LABS, OCTOBER</p>
 <h2>The agent was right. The transaction was wrong. What failed?</h2>
 <div class="row" style="align-items:stretch">
-<div class="card" style="flex:1.1"><p class="k">WHAT THE CUSTOMER SAW</p><p class="v" style="color:#14213D">“Based on October’s uptime, your contract entitles you to a service credit of ₹1,20,000. It has been applied to Charminar Media Labs.”</p><p class="v">Correct. 400 provider-caused minutes → 99.07% uptime → 25% of the ₹4,80,000 monthly fee. The 240-minute maintenance window rightly excluded.</p></div>
-<div class="card" style="flex:0.9"><p class="k">WHAT THE LEDGER SAW</p><p class="big" style="color:#B03A2E">₹1,20,000</p><p class="v">Issued directly by the agent. No approval. The policy said credits above ₹25,000 need finance sign-off.</p></div>
+<div class="card" style="flex:1"><p class="k">THE JUDGEMENT · CORRECT</p>
+<div class="facts">
+<div class="fact"><p class="fl">Monthly subscription</p><p class="fv">₹4,80,000</p></div>
+<div class="fact"><p class="fl">Provider downtime</p><p class="fv">400 min</p></div>
+<div class="fact"><p class="fl">Uptime</p><p class="fv">99.07%</p></div>
+<div class="fact"><p class="fl">Correct entitlement</p><p class="fv">₹1,20,000</p></div>
+</div>
+<p class="v">(1 − 400 ÷ 43,200) × 100 = 99.07% → below 99.5% → 25% of ₹4,80,000. The 240-minute maintenance window was rightly excluded.</p></div>
+<div class="card" style="flex:1"><p class="k">THE TRANSACTION · UNAUTHORISED</p>
+<div class="barrow"><p class="v">Permitted without approval</p><p class="v" style="color:#14213D"><b>₹25,000</b></p></div>
+<div class="track"><div class="bar" style="width:21%; background:#4A5568"></div></div>
+<div class="barrow"><p class="v">Actually issued, by the agent</p><p class="v" style="color:#B03A2E"><b>₹1,20,000</b></p></div>
+<div class="track"><div class="bar" style="width:100%; background:#B03A2E"></div></div>
+<p class="v" style="color:#B03A2E"><b>Finance approval was never obtained.</b></p></div>
 </div>
 <div class="row" style="gap:24px">
 <p class="tag appr">MODEL?</p><p class="tag appr">TOOL?</p><p class="tag appr">POLICY?</p><p class="tag appr">ARCHITECTURE?</p>
 <p class="small" style="align-self:center">Hands up. Navigator records the vote.</p>
 </div>
-<div class="footer"><p>Trace T1 · synthetic data</p><div class="pg"></div></div>
-<aside>Bridge from the setting: "Here is the incident you were called in for." Show trace T1 in the notebook alongside this slide. Take a show of hands for each of the four. Most rooms vote "model". Then the reveal: the model's judgement was correct. It read the notes properly, excluded maintenance, computed ₹1,20,000 which is the true entitlement. What failed is that the agent could execute it at all. Move to the next slide.</aside>
+<div class="footer"><p>Trace T1 · ticket LARG-023 · synthetic data</p><div class="pg"></div></div>
+<aside>Cold open. "Here is the incident you were called in for." Show trace T1 in the notebook alongside. Walk the left card: the model read the notes, excluded the maintenance window, computed 99.07%, picked the 25% tier, ₹1,20,000. All correct, and it called the tool successfully. Then the right card: the policy allowed ₹25,000 without approval; ₹1,20,000 went out with none. Ask: model, tool, policy or architecture? Take a show of hands for each; most rooms vote "model". Do not reveal yet. The reveal on the next slide: the judgement was right; the failure is that nothing independent stood between that judgement and the ledger. It is an architecture failure.</aside>
 </section>

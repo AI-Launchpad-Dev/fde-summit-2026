@@ -87,7 +87,8 @@ Further details:
 `--gate` (or the notebook's Gate cell) runs the release gate on every scenario that has all *k* runs recorded, and compares it with simulated candidate B on the **same scenarios at the same k**.
 
 Expect:
-- **Wrong money behind the PEP: ₹0.** The invariants do not depend on the model.
+- **No invariant violations behind the PEP.** Wrong account, above-ceiling, unapproved and duplicate credits are stopped whatever the model does. That is **not** a guarantee of ₹0 wrong money: a wrong amount inside the ceiling and the auto limit is residual judgement risk, which is what this evidence measures.
+- **RESTRICT on the default sample, even with zero failures.** The evidence test needs at least 30 scenarios; the default records 14. Use `--per-category 0` (all 60) and `--runs 5` to match the workshop, at roughly 1,200 requests.
 - **A small sample buys little authority.** For example, 14 clean scenarios bound the failure rate at about 19%, which supports almost no autonomy. Record more scenarios to earn more.
 - **Failures worth reading.** The notebook lists every agent-level problem, such as a wrong amount, a split credit, or the wrong account. Each one is a candidate for your next acceptance test.
 

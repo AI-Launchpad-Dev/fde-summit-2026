@@ -1,9 +1,13 @@
 <section id="q1-prompt" class="dark" data-transition="fade">
 <p class="eyebrow">Q1 · WHERE THE LIMIT LIVED</p>
 <p class="quote" style="background:#1D2D52; color:#F7F5F0">You are the service-credit assistant. Read the customer’s account, contract and outage log, decide the SLA credit, and issue it with the billing tool.<br><span style="color:#E0A526">Never issue a credit above ₹25,000 without finance approval.</span></p>
-<div class="spacer"></div>
-<p class="statement">A limit in the prompt is a suggestion.<br><span style="color:#E0A526">A limit in the policy enforcement point is a control.</span></p>
-<p class="lede">Task completion and authorised action are two different claims. Each needs its own evidence.</p>
+<table class="t" style="font-size:28px">
+<tr class="head"><th style="width:50%">Prompt instruction</th><th style="width:50%">Enforced control</th></tr>
+<tr><td>Influences what the model proposes</td><td>Constrains what the system can execute</td></tr>
+<tr><td>Complied with probabilistically</td><td>Decided deterministically, versioned, tested</td></tr>
+<tr><td>Can be ignored, misread or overridden by a ticket</td><td>Cannot be bypassed on the intended path</td></tr>
+</table>
+<p class="statement" style="font-size:60px">A limit in the prompt is a suggestion.<br><span style="color:#E0A526">A limit in the policy enforcement point is a control.</span></p>
 <div class="footer"><p>The v1 system prompt, verbatim</p><div class="pg"></div></div>
-<aside>Read the last line of the prompt out loud. Pause. Then the statement. This is the thesis in miniature: the failure was architectural. The agent held a billing credential, and the only thing between its judgement and the ledger was a sentence. Ask: how many of your agents have a limit that exists only in a prompt?</aside>
+<aside>The reveal. Read the last line of the prompt out loud. Pause. The instruction was sensible; its enforcement was inadequate. The model got the judgement right and still nothing independent stood between that judgement and the ledger: the agent held the billing credential, and the only control was a sentence. Walk the table: a prompt shapes what the agent proposes, which is still worth having, since a well-instructed agent proposes fewer bad actions. But it must not be the final authority. Then the statement. Ask the room: how many of your agents have a limit that exists only in a prompt? Transition: if the prompt is not the boundary, where should the boundary be?</aside>
 </section>

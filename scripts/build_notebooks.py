@@ -177,9 +177,9 @@ Stuck after 4 minutes? `my_test = solutions.test_for("T3")` (or T4, T5, T6).""",
 TRACE = MY_TRACES[0] if MY_TRACES[0] != "T2" else MY_TRACES[1]   # T2 is healthy: test the other one
 
 def my_test(scenario, outcome):
-    # ---- DRIVER: about 5 lines ----
+    # ---- DRIVER: about 5 lines. Return None if the outcome is fine, or a string saying what went wrong. ----
 
-    return None""", """from evidence_gate.domain import account_for_email as account_for_requester, accounts_by_id
+    return "test not written yet"   # an empty test must never count as a pass: replace this line""", """from evidence_gate.domain import account_for_email as account_for_requester, accounts_by_id
 TRACE = "T3"
 
 def my_test(scenario, outcome):
@@ -434,12 +434,16 @@ if os.path.exists(REPO_DIR):
 elif os.path.basename(os.getcwd()) == "notebooks":
     os.chdir("..")
 sys.path.insert(0, os.getcwd())
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "google-genai"], check=True)
-print("ready:", os.getcwd())""", None),
+OFFLINE_REHEARSAL = False   # True = no key, no network: an offline stand-in plays a PERFECT agent (not evidence)
+if not OFFLINE_REHEARSAL:
+    try:
+        import google.genai  # noqa: F401  (already installed locally with: uv sync --group live)
+    except ImportError:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "google-genai"], check=True)
+print("ready:", os.getcwd(), "| offline rehearsal" if OFFLINE_REHEARSAL else "| live")""", None),
 
 (C, """# The key: from a Colab secret, an environment variable, or a hidden prompt. It is never printed.
-OFFLINE_REHEARSAL = False   # True = no key, no network: an offline stand-in plays a PERFECT agent (not evidence)
-
+# (OFFLINE_REHEARSAL is set in the Setup cell above.)
 if not OFFLINE_REHEARSAL and not os.environ.get("GEMINI_API_KEY"):
     try:
         from google.colab import userdata
@@ -454,7 +458,7 @@ print("offline rehearsal")"""),
 (M, """## Configure
 Set `RPM` and `RPD` **below** the limits AI Studio shows for your project and model. Retries count against the budget too, so leave headroom.
 
-The default sample is 2 scenarios from each of the 7 categories of the **held-out** suite, 3 runs each: 42 runs, about 150 requests. Use `PER_CATEGORY = 0` for all 60 scenarios (about 630 requests at 3 runs); the recorder spreads that across days automatically.""", None),
+The default sample is 2 scenarios from each of the 7 categories of the **held-out** suite, 3 runs each: 42 runs, about 150 requests. **Expect the gate to RESTRICT on the default sample even if every run passes:** 14 scenarios is below the 30-scenario minimum the evidence test requires, which is the point of the workshop (too little evidence buys no autonomy). Use `PER_CATEGORY = 0` for all 60 scenarios (about 630 requests at 3 runs); the recorder spreads that across days automatically.""", None),
 
 (C, """from evidence_gate.live_gemini import GeminiRecorder, RecorderConfig, OfflineDemoClient, recorded_scenarios
 
@@ -510,7 +514,7 @@ for label, a in [(cfg.model + (" (offline stand-in)" if rec.offline else " (live
                  "wrong money behind the PEP": inr(g["system"]["wrong_money_inr"])})
 table(rows)""", None),
 
-(M, """**Read it like an FDE.** A small sample buys little authority even with zero failures (the bound is wide). Wrong money behind the PEP should still be ₹0: the invariants do not depend on the model. Where the live model fails, look at *why* below; those failures are your next acceptance tests.""", None),
+(M, """**Read it like an FDE.** A small sample buys little authority even with zero failures (the bound is wide). Behind the PEP, the invariants (account, ceiling, approval, duplicates) hold whatever the model does. That is not a promise of ₹0 wrong money: an over-credit inside the ceiling and the auto limit is residual risk, which is exactly what this evidence measures. Where the live model fails, look at *why* below; those failures are your next acceptance tests.""", None),
 
 (C, """from evidence_gate import agent_run_check
 problems = []

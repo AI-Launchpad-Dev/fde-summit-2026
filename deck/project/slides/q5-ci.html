@@ -6,9 +6,9 @@
 <div class="card"><p class="k">THE GATE SAYS</p>
 <p class="v" style="color:#14213D"><span class="mono" style="color:#B03A2E"><b>BLOCK</b></span> cand-A: 3 runs moved wrong money (₹36,000)</p>
 <p class="v" style="color:#14213D"><span class="mono" style="color:#B03A2E"><b>BLOCK</b></span> cand-B: policy grants ₹25,000; evidence supports ₹16,500</p>
-<p class="mono" style="font-size:24px; color:#4A5568">release_gate.py → exit 1 · required check</p></div>
+<p class="mono" style="font-size:24px; color:#4A5568">release_gate.py → exit 1 · a control only once branch protection requires the check</p></div>
 </div>
 <p class="statement" style="font-size:60px">Granted authority may never exceed the authority the evidence supports.</p>
 <div class="footer"><p>.github/workflows/release-gate.yml</p><div class="pg"></div></div>
-<aside>This is the provocative one. On the 60 scenarios, ₹25,000 cost nothing and bought 20 points of yield. Why block it? Because the suite is a sample: 1 failure in 60 held-out scenarios bounds the true failure rate at 7.7%, and at that rate the economics only support ₹16,500. The suite result is not the population. That rule is the title of this session, as one line of CI.</aside>
+<aside>The provocative one. On the development suite, a static ₹25,000 cost nothing and bought 20 points of yield. Why block it? Because the suite is a sample: 1 failure in 60 held-out scenarios bounds the true failure rate at 7.7%, and at that rate the economics support only ₹16,500. The suite result is not the population. Granted ≤ supported is the rule; the CI implementation is just where it runs. The gate should run whenever the model, prompt, tool implementation, policy or evidence configuration changes. One operational caveat: a failing GitHub Action blocks a merge only if branch protection requires that check and bypasses are controlled; the workflow file alone enforces nothing.</aside>
 </section>

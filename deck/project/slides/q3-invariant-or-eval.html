@@ -8,7 +8,8 @@
 <tr><td>T5</td><td>Never above the contractual ceiling</td><td>invariant · PEP denies</td></tr>
 <tr class="hl"><td>T6</td><td>Credit equals the true entitlement</td><td>needs labelled truth · evaluation</td></tr>
 </table>
+<p class="small"><b>Invariant:</b> must always hold, and can be checked at runtime from trusted data. <b>Evaluation:</b> performance measured against labelled truth.</p>
 <p class="statement" style="font-size:56px">Rules bound the blast radius.<br>Evidence governs the judgement inside the bound.</p>
 <div class="footer"><p>evidence_gate/solutions.py</p><div class="pg"></div></div>
-<aside>T3, T4 and T5 pass for candidate B because of the architecture, not because the agent got better: they are invariants and the PEP or executor enforces them. T6 is different: an over-credit that sits inside the contractual ceiling cannot be caught by any runtime rule, because at runtime nobody hands you the right answer. That residual judgement risk is what evidence and economics govern. That is Q4.</aside>
+<aside>One of the deepest ideas in the hour. T3, T4 and T5 pass for candidate B because of the architecture, not because the agent improved: the right account can be checked against identity data, a duplicate against transaction state, the ceiling by calculation. T6 is different. The PEP can enforce a ceiling computed as if every outage minute counted, but it cannot independently know which free-text notes genuinely qualify. An over-credit between the true entitlement and that ceiling is residual semantic risk, and no runtime rule catches it, because at runtime nobody hands you the right answer. That is what evidence and economics govern, which is why neither deterministic policy nor evaluations alone are enough. Bridge to Q4: so how much of that residual risk are we willing to automate?</aside>
 </section>

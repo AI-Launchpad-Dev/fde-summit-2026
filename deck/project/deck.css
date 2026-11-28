@@ -117,3 +117,29 @@ table.ref { font-size: 24px; color: var(--ink); width: 100%; }
 table.ref td, table.ref th { padding: 6px 12px; vertical-align: top; text-align: left; }
 table.ref a { color: var(--allow); text-decoration: underline; }
 .mat { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 24px; color: var(--slate); }
+
+/* big picture */
+.pillar { display: flex; gap: 32px; align-items: center; background: #FFFFFF; border: 2px solid #E2DCCD; border-left: 8px solid var(--amber); border-radius: 12px; padding: 14px 32px; }
+.pillar h3 { font-size: 36px; }
+.pillar .v { font-size: 28px; line-height: 1.35; color: var(--ink); }
+.pillar .disc { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 24px; color: var(--amber-ink); }
+
+/* agent loop */
+.loop { display: flex; flex-direction: column; gap: 0; }
+.node { flex: 1; background: var(--paper); border: 2px solid #C9D3E3; border-radius: 16px; padding: 24px 32px; display: flex; flex-direction: column; gap: 8px; }
+.node.hot { border-color: var(--deny); }
+.node h3 { font-size: 36px; }
+.node .v { font-size: 28px; line-height: 1.35; color: var(--slate); }
+.hgap { width: 120px; display: flex; align-items: center; justify-content: center; }
+.hgap x-shape { width: 72px; height: 36px; background: var(--amber); }
+.vgap { width: 50%; height: 64px; display: flex; align-items: center; justify-content: center; }
+.vgap x-shape { width: 36px; height: 56px; background: var(--amber); }
+
+/* incident facts and authority bars */
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; }
+.fact { display: flex; flex-direction: column; gap: 2px; }
+.fact .fl { font-size: 24px; color: var(--slate); }
+.fact .fv { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 48px; font-weight: 700; line-height: 1.1; color: var(--ink); }
+.barrow { display: flex; justify-content: space-between; align-items: baseline; }
+.track { height: 28px; background: #ECE7DC; border-radius: 14px; overflow: hidden; }
+.bar { height: 28px; border-radius: 14px; }

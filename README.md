@@ -98,7 +98,7 @@ No uv? `python -m venv .venv`, activate it, `pip install -r requirements.txt`, t
 Read **[docs/INSTRUCTOR_GUIDE.md](docs/INSTRUCTOR_GUIDE.md)**: run sheet minute by minute, what to say at each reveal, what to cut when time runs short, and a solo dry-run checklist.
 
 - `notebooks/workshop_instructor.ipynb`: the same notebook with every answer filled in and teaching notes. Share the repository with participants when the session starts.
-- **The slides:** `deck/Evidence-Before-Autonomy.pdf` (27 slides, links clickable) is the offline copy. The live deck is a Claude Slides presentation shared separately; `deck/project/` is its source (HTML slides plus `deck.json` and `deck.css`), which is not meant to be opened directly.
+- **The slides:** `deck/Evidence-Before-Autonomy.pdf` (30 slides, links clickable) is the offline copy. The live deck is a Claude Slides presentation shared separately; `deck/project/` is its source (HTML slides plus `deck.json` and `deck.css`), which is not meant to be opened directly.
 - `deck/qr-*.png` are print-ready QR codes for table cards: the Colab notebook, the repository, and the landscape page.
 - **Take it to work:** [docs/LANDSCAPE.md](docs/LANDSCAPE.md) maps each idea to tools, standards and regulations that exist today (slides A1 and A2 summarise it).
 
