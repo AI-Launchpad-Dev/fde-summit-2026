@@ -2,14 +2,15 @@
 <p class="eyebrow">Q3 · TWO KINDS OF EVIDENCE</p>
 <h2>A trace tells you what an old version did. Only a test tells you what a new one will do.</h2>
 <div class="row" style="align-items:stretch">
-<div class="card"><p class="k">HISTORICAL</p><h3>What happened?</h3><p class="v">A recorded execution of a previous version and its consequences. It tells you where to look. It cannot vouch for a candidate.</p></div>
-<div class="card" style="border-color:#E0A526"><p class="k">EXECUTABLE</p><h3>Would the new version behave correctly?</h3><p class="v">A reproducible scenario run against the candidate, checking the proposal <b>and</b> the resulting state of the ledger.</p></div>
+<div class="card" style="padding:18px 32px; gap:8px"><p class="k">HISTORICAL</p><h3>What happened?</h3><p class="v">A recorded execution of a previous version and its consequences. It tells you where to look. It cannot vouch for a candidate.</p></div>
+<div class="card" style="border-color:#E0A526; padding:18px 32px; gap:8px"><p class="k">EXECUTABLE</p><h3>Would the new version behave correctly?</h3><p class="v">A reproducible scenario run against the candidate, checking the proposal <b>and</b> the resulting state of the ledger.</p></div>
 </div>
-<div class="col" style="gap:12px">
+<p style="font-family:'Space Grotesk', Arial, sans-serif; font-size:36px; font-weight:600; line-height:1.2; color:#14213D; border-left:8px solid #E0A526; padding-left:24px">The FDE’s responsibility is to convert important incidents into repeatable regression tests.</p>
+<div class="col" style="gap:4px">
 <p class="mono" style="font-size:24px">T3 test: FAIL (15/25 runs) | agent=v1-prod:dd63ff7997 | policy=none</p>
 <p class="mono" style="font-size:24px">T3 test: PASS (25/25 runs) | agent=cand-B-tool-fix:9b9f45ce4f | policy=doa-2026.11-v1</p>
 </div>
 <p style="font-size:32px; font-weight:600">Evidence without provenance is an anecdote.</p>
-<div class="footer"><p>Record with every result: model · prompt · tool schema · tool code · policy · dataset · config</p><div class="pg"></div></div>
+<div class="footer"><p>Record with every result: model · prompt · tool schema · tool code · policy · dataset · config; run_acceptance_test() · harness.py&nbsp;</p><div class="pg"></div></div>
 <aside>A trace describes one past execution. It is not a guarantee about a future one, especially after the model, prompt or tool changes. The FDE's job is to turn important incidents into repeatable regression tests. The two lines are real kit output (T3, 5 runs each over the account-mismatch scenarios). Point at the right-hand side of each: agent=v1-prod:dd63ff7997 policy=none, versus agent=cand-B-tool-fix:9b9f45ce4f policy=doa-2026.11-v1. Without that, a result cannot be tied to the version that produced it. Change the prompt, model, tool schema or policy and the evidence no longer applies. State the caveat once: candidate behaviour here is simulated, so these runs validate the replay and control machinery, not a real model's future behaviour; the Gemini recorder exists for that.</aside>
 </section>

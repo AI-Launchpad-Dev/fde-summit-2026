@@ -1,7 +1,8 @@
-<section id="q2-doa">
+<section id="q2-doa" style="gap:22px">
 <p class="eyebrow">Q2 · DELEGATION OF AUTHORITY</p>
 <h2>Nobody gets signing authority on day one. Not new hires. Not agents.</h2>
-<table class="t">
+<p style="font-size:32px; font-weight:600; line-height:1.25; color:#4A5568">DoA turns risk appetite into actionable rules, the way finance already limits who may approve what.</p>
+<table class="t" style="font-size:26px">
 <tr class="head"><th style="width:20%">Action class</th><th style="width:24%">Agent authority</th><th style="width:56%">Condition</th></tr>
 <tr><td>read_account</td><td>autonomous</td><td>requester’s own account only</td></tr>
 <tr><td>recommend_credit</td><td>autonomous</td><td>a proposal; no money moves</td></tr>
@@ -9,8 +10,8 @@
 <tr><td>execute_credit</td><td>with bound approval</td><td>above the auto limit, up to ₹2,00,000 · approver: finance manager</td></tr>
 <tr><td>execute_credit</td><td>none</td><td>above ₹2,00,000, or any invariant fails</td></tr>
 </table>
-<p class="small">A matrix, not a ladder: authority depends on action, requester, amount, current exposure and evidence. The ₹2,00,000 ceiling is mandatory; the auto limit is earned.</p>
-<p style="font-size:30px; font-weight:600">🧭 Which rung is your most autonomous agent on today? Could you show the evidence that earned it?</p>
+<p class="small"><b>A matrix, not a ladder:</b> Authority depends on action, requester, amount, current exposure and evidence - not on one universal scale.<br>The ₹2,00,000 ceiling is mandatory; the auto limit is earned. An approver can lift the auto limit, never the ceiling.</p>
+<p style="font-size:28px; font-weight:600">🧭 What level of authority does your most autonomous agent have today? Could you show the evidence that earned it?</p>
 <div class="footer"><p>fixtures/policy/doa_v1.json</p><div class="pg"></div></div>
 <aside>Delegation of authority turns an organisation's risk appetite into rules. Finance already lives by one for people: different staff may approve different transactions up to different limits. We are writing one for an agent. A matrix, not a ladder: reading sensitive customer records can be riskier than executing a small, reversible credit, so there is no single scale. Two different limits: the ₹2,00,000 approval ceiling is mandatory and no approval through this path can lift it; the auto limit is earned from evidence, and an authorised human can approve above it, within the ceiling. Note the highlighted row: "auto limit (derived)". We do not type it in; by Q4 the room derives it. Ask two or three navigators the question at the bottom. Expect: effectively autonomous, no evidence register.</aside>
 </section>

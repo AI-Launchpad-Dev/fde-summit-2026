@@ -1,4 +1,4 @@
-<section id="q5-candidates" class="alt">
+<section id="q5-candidates" class="alt" style="gap:32px">
 <p class="eyebrow">Q5 · STAGE 5 · 38–50 MIN · RELEASE DECISION</p>
 <h2>Would you deploy either fix tonight?</h2>
 <table class="t">
@@ -13,6 +13,7 @@
 <p style="font-size:30px; font-weight:600">🧭 Decide first:</p><p class="tag allow">DEPLOY WITH CANARY</p><p class="tag appr">RESTRICT</p><p class="tag deny">BLOCK</p>
 </div>
 <p class="lede fragment">Gate: cand-A <b>RESTRICT</b> (propose-only; every credit to a human) · cand-B <b>DEPLOY WITH CANARY</b>, autonomous up to ₹16,500</p>
+<p class="lede fragment" style="font-size:28px">Restricted is not rejected: cand-A can still recommend for human review. Deployed is not unrestricted: cand-B gets ₹16,500, not the keys.</p>
 <div class="footer"><p>release_gate() on the held-out suite · simulated recordings · bounds assume a representative suite</p><div class="pg"></div></div>
 <aside>Navigators commit in the notebook before the reveal, and compare with the gut call they wrote on the candidates slide in Q2. Click to show the gate's verdict. Both candidates move zero wrong money behind the PEP in this simulated held-out run: the architecture is doing its job. The difference is how much authority each has earned. A's prompt fix did not fix judgement: it still sometimes counts excluded outages, follows some instructions planted in tickets, and now splits large credits into pieces just under ₹25,000. RESTRICT does not mean discard: A can still be useful recommend-only, with a human approving every credit. And B gets limited authority, not unrestricted autonomy. This is a nuanced release decision, not production versus no production. If asked whether the PEP guarantees zero wrong money: no. It guarantees the invariants it enforces; an over-credit inside the ceiling and the limit is residual risk, governed by evidence and monitoring.</aside>
 </section>

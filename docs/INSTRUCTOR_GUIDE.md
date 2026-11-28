@@ -15,17 +15,18 @@ Use this guide with `notebooks/workshop_instructor.ipynb` (every answer filled i
 | Two days before | Ask the organisers for: tables (not theatre rows), power strips, Wi-Fi that allows `colab.research.google.com` and `github.com` | Colab needs both |
 | Two days before | Print the QR codes in `deck/qr-colab-workshop.png` on table cards (one per table) | People scan faster from a card than from a far slide |
 | Optional | Record real model runs with a free Gemini key (`docs/LIVE_RECORDING_GEMINI.md`) | Lets you answer "but what does a real model do?" with your own numbers |
-| The morning | In **one Chrome window**: the deck (Present mode), the workshop notebook in Colab, the instructor notebook (already run once) and the repo, as tabs. Switch with Ctrl+Tab. Put `deck/Evidence-Before-Autonomy.pdf` on a USB stick | Fallbacks are one click away; the projector never leaves the browser |
+| The morning | In **one Chrome window**: the deck (Present mode), the workshop notebook in Colab, the instructor notebook (already run once) and the repo, as tabs. Switch with Ctrl+Tab. Put `deck/Evidence-Before-Autonomy.pptx` (animated) and `.pdf` on a USB stick | Fallbacks are one click away; the projector never leaves the browser |
 
 **If the venue Wi-Fi blocks Colab:** people can follow on the projected instructor notebook in pairs; the decisions (the navigator's job) still work without a laptop. Anyone with Python can also `git clone` and run locally (README).
 
 **Know these cold before the day** (each is in the speaker notes of the slide named):
-- Entitlement vs authorisation (slide 4): the contract decides what is owed; the policy decides who may issue it.
-- How ₹16,500 is derived (slide 17): (p_U − p_human)(0.6A + 5,000) < ₹1,000 with p_U = 7.66%.
-- What Clopper–Pearson and pass^k assume (slides 18, 22): independent, representative scenarios.
-- Atomic reservations and idempotency (slide 20).
-- Rollback vs demotion (slide 24): rollback changes the software; demotion changes the authority.
-- The uptime convention: a 30-day billing month (43,200 minutes). October's 31 days would give 99.10% instead of 99.07%: same tier, same credit.
+- Entitlement vs authorisation (slide 5): the contract decides what is owed; the policy decides who may issue it.
+- Invariant vs evaluation, and residual judgement risk (slides 14–15): rules bound the blast radius; evidence governs the judgement inside the bound.
+- How ₹16,500 is derived (slide 18): (p_U − p_human)(0.6A + 5,000) < ₹1,000 with p_U = 7.66%.
+- What Clopper–Pearson and pass^k assume (slides 19, 23): independent, representative scenarios.
+- Atomic reservations and idempotency (slide 21).
+- Rollback vs demotion (slide 25): rollback changes the software; demotion changes the authority.
+- The uptime convention: the slides use October's calendar month (44,640 minutes), so 99.10%. The kit's code uses a 30-day month (43,200 minutes), so the notebook prints 99.07%. Same tier, same credit; if someone spots it, say so.
 
 ---
 
@@ -35,14 +36,14 @@ The slide numbers are the deck's. "Cut" says what to drop if you are behind; eve
 
 | Min | Slides | Stage | You do | Room does | Checkpoint | Cut if late |
 |---|---|---|---|---|---|---|
-| 0–4 | 1–5 | Open | Introduce; **the big picture** (slide 2: three problems, the agent is only the vehicle); **what the agent does** (3); **the contract vs the policy** (4: entitlement ≠ authorisation); **your brief** (5); everyone scans the QR and runs **Setup** | Pairs form: driver, navigator | Hands up: "Setup printed *ready*" | Slides 3–4 in one minute together: the loop, the exclusion rule, the ₹25,000 policy |
+| 0–4 | 1–5 | Open | Introduce; **the big picture** (slide 2: three problems, the agent is only the vehicle); **your brief** (3); everyone scans the QR and runs **Setup**; **what the agent does** (4); **the contract vs the policy** (5: entitlement ≠ authorisation) | Pairs form: driver, navigator | Hands up: "Setup printed *ready*" | Slides 4–5 in one minute together: the loop, the exclusion rule, the ₹25,000 policy |
 | 4–7 | 6–7 | **Q1** Incident | Charminar Media Labs: walk the judgement card, then the authority bars; take the vote; reveal with the prompt-vs-control table | Vote: model / tool / policy / architecture | Most voted "model" | Skip the table on slide 7, say the statement |
 | 7–13 | 8–11 | **Q2** Architecture | Agent / PEP / executor; three gates (Monday, Tuesday, Friday); DoA matrix; **the two candidate fixes and the two suites** (11) | Run the "what can the agent touch" cell; navigator answers the DoA question and writes a gut call on A vs B | Someone says "it holds no credential" | Gates slide (9) as one sentence |
-| 13–24 | 12–14 | **Q3** Forensics (hands-on) | Walk the room; at 4 min stuck pairs use `solutions.test_for(...)` | Notebook deals each pair a set of 2 traces; name the rule; write a ~5-line test; run it | At 22 min: two pairs read their finding aloud | Pairs do one trace, not two |
-| 24–38 | 15–20 | **Q4** Authority (hands-on) | Baselines; three tests; **where ₹16,500 comes from** (17); "zero failures is not zero risk"; adversarial suite; race and timeout | Navigators tune costs and caps; run the attack and the two demos | At 36 min: one navigator defends a limit to "the CFO" (you) | Derivation (17) in one sentence; show race and timeout from the front |
-| 38–50 | 21–25 | **Q5** Release | Navigators decide **before** the reveal (compare with their slide-11 gut call); pass^k; the CI block; the canary (demotion is not rollback); 60-second "who gates the gatekeeper?" | Decide deploy / restrict / block; run the reveal | Show of hands on cand-B before reveal | pass^k (22) in one sentence; gatekeeper (25) in one sentence |
-| 50–57 | 26 | **Q6** Handover | The decision record: what writes itself vs what needs a human | Fill the human fields | One pair reads their kill switch line | Make it take-home |
-| 57–60 | 27–30 | Close | Thesis (the same three sentences as slide 2, now a method); four judgements; Monday-morning actions; repo QR; **appendix A1–A2** for 30 seconds | Scan the repo QR | — | Never cut the thesis; the appendix is for reading later |
+| 13–24 | 12–15 | **Q3** Forensics (hands-on) | Walk the room; at 4 min stuck pairs use `solutions.test_for(...)` | Notebook deals each pair a set of 2 traces; name the rule; write a ~5-line test; run it | At 22 min: two pairs read their finding aloud | Pairs do one trace, not two |
+| 24–38 | 16–21 | **Q4** Authority (hands-on) | Baselines; three tests; **where ₹16,500 comes from** (18); "zero failures is not zero risk"; adversarial suite; race and timeout | Navigators tune costs and caps; run the attack and the two demos | At 36 min: one navigator defends a limit to "the CFO" (you) | Derivation (18) in one sentence; show race and timeout from the front |
+| 38–50 | 22–26 | **Q5** Release | Navigators decide **before** the reveal (compare with their slide-11 gut call); pass^k; the CI block; the canary (demotion is not rollback); 60-second "who gates the gatekeeper?" | Decide deploy / restrict / block; run the reveal | Show of hands on cand-B before reveal | pass^k (23) in one sentence; gatekeeper (26) in one sentence |
+| 50–57 | 27 | **Q6** Handover | The decision record: what writes itself vs what needs a human | Fill the human fields | One pair reads their kill switch line | Make it take-home |
+| 57–60 | 28–31 | Close | Thesis (the same three sentences as slide 2, now a method); four judgements; Monday-morning actions; repo QR; **appendix A1–A2** for 30 seconds | Scan the repo QR | — | Never cut the thesis; the appendix is for reading later |
 
 **Never cut:** the incident reveal, the trust boundary, the three tests, evidence-derived authority, operational demotion, the closing thesis. **Compress first:** the statistics, the candidate comparison, the gatekeeper provocation. **Demonstrate instead of hands-on:** race and timeout. **Reference only:** the appendix.
 
@@ -69,7 +70,7 @@ The slide numbers are the deck's. "Cut" says what to drop if you are behind; eve
 | "Clopper–Pearson on a curated suite?" | It is an illustrative bound and assumes the suite is representative of real tickets. That assumption belongs in the decision record's "not covered" field. |
 | "Can an LLM judge be the policy engine?" | It can give a semantic risk signal or help interpret an ambiguous request. Mandatory financial and authorisation invariants stay deterministic and independently enforced. |
 | "Can a human approval override everything?" | It lifts the *autonomy* limits only. The mandatory ceilings (entitlement, approval limit) run first and cannot be lifted. Approvals are single-use and bound to one exact transaction. |
-| "Which vendor product does this?" | Appendix A1 and `docs/LANDSCAPE.md`: policy engines (OPA, Cedar, AgentCore Policy), tool gateways (LangSmith Tool Gateway, Google semantic governance), identity (Entra Agent ID, MCP authorization), approvers (Claude Ship). None gives you transaction-bound approvals, atomic caps or your own evidence. The method is vendor-neutral; the gatekeeper itself must earn its rung. |
+| "Which vendor product does this?" | Appendix A1 and `docs/LANDSCAPE.md`: policy engines (OPA, Cedar, AgentCore Policy), tool gateways (LangSmith Tool Gateway, Google semantic governance), identity (Entra Agent ID, MCP authorization), approvers (Claude Ship). None gives you transaction-bound approvals, atomic caps or your own evidence. The method is vendor-neutral; the gatekeeper itself must earn its level of authority. |
 | "Why use an agent at all? Why not a deterministic workflow?" | Use deterministic software wherever the decision is fully specifiable. The agent earns its place interpreting free-text outage notes and customer context. Calculation, authorisation and execution stay deterministic. |
 | "Won't a more capable model fix this?" | It may improve judgement. It does not give you credential isolation, concurrency safety, authorisation or idempotency, and it is still probabilistic. |
 | "Are 60 synthetic scenarios enough for production?" | No. They illustrate the method and validate the control architecture. Production authority needs representative real data, risk-based coverage, real candidate runs and explicit acceptance of residual uncertainty. |
@@ -79,7 +80,7 @@ The slide numbers are the deck's. "Cut" says what to drop if you are behind; eve
 | "What if the provider silently changes the model?" | The evidence may no longer apply. Pin model versions where possible, record provenance, monitor, and re-run the gate on any meaningful change. |
 | "Why not just roll back when drift appears?" | Rollback may not help when the world changed, not the code. Restricting authority keeps the agent useful for low-risk work while the action class is investigated. |
 | "Does the PEP guarantee no wrong money?" | No. It guarantees the invariants it enforces. A wrong amount inside the ceiling and the auto limit is residual risk, governed by evidence and monitoring. The ₹0 in the simulated results is an observation for those fixtures, not a promise. |
-| "How do I start Monday?" | Export 50 real traces; write down your agent's rung and the evidence for it; move one limit out of a prompt into code that fails closed. |
+| "How do I start Monday?" | Export 50 real traces; write down your agent's level of authority and the evidence for it; move one limit out of a prompt into code that fails closed. |
 
 ---
 
@@ -101,7 +102,7 @@ You cannot rehearse with a group, so rehearse alone, twice, with a timer.
 | Colab is slow to start | Talk through Q1 while it starts; nobody needs code until Q2 |
 | A pair is lost mid-stage | "Re-run Setup, then jump to the stage we are on": every stage is self-contained |
 | A pair's Stage 3 test errors | `my_test = solutions.test_for(TRACE)` and move on |
-| Projector or slides fail | Open `deck/Evidence-Before-Autonomy.pdf` (offline), or teach from the instructor notebook; every number on a slide is in it |
+| Projector or slides fail | Open `deck/Evidence-Before-Autonomy.pptx` in PowerPoint (offline, animated: each click reveals the next block, the cover builds by itself) or the `.pdf`, or teach from the instructor notebook; every number on a slide is in it |
 | Running 5 minutes late at minute 38 | Do Q5 from the front; Q6 becomes take-home |
 
 ---

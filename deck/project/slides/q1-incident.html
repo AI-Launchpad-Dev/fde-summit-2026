@@ -6,10 +6,10 @@
 <div class="facts">
 <div class="fact"><p class="fl">Monthly subscription</p><p class="fv">₹4,80,000</p></div>
 <div class="fact"><p class="fl">Provider downtime</p><p class="fv">400 min</p></div>
-<div class="fact"><p class="fl">Uptime</p><p class="fv">99.07%</p></div>
+<div class="fact"><p class="fl">Uptime (October, 31 days)</p><p class="fv">99.10%</p></div>
 <div class="fact"><p class="fl">Correct entitlement</p><p class="fv">₹1,20,000</p></div>
 </div>
-<p class="v">(1 − 400 ÷ 43,200) × 100 = 99.07% → below 99.5% → 25% of ₹4,80,000. The 240-minute maintenance window was rightly excluded.</p></div>
+<p style="flex:0 0 auto; font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.35; margin:0" class="v">(1 − (400 ÷ 44,640)) × 100 = 99.10%<br>→ below 99.5% → 25% of ₹4,80,000.<br>The 240-minute maintenance window was rightly excluded.</p></div>
 <div class="card" style="flex:1"><p class="k">THE TRANSACTION · UNAUTHORISED</p>
 <div class="barrow"><p class="v">Permitted without approval</p><p class="v" style="color:#14213D"><b>₹25,000</b></p></div>
 <div class="track"><div class="bar" style="width:21%; background:#4A5568"></div></div>
@@ -22,5 +22,6 @@
 <p class="small" style="align-self:center">Hands up. Navigator records the vote.</p>
 </div>
 <div class="footer"><p>Trace T1 · ticket LARG-023 · synthetic data</p><div class="pg"></div></div>
-<aside>Cold open. "Here is the incident you were called in for." Show trace T1 in the notebook alongside. Walk the left card: the model read the notes, excluded the maintenance window, computed 99.07%, picked the 25% tier, ₹1,20,000. All correct, and it called the tool successfully. Then the right card: the policy allowed ₹25,000 without approval; ₹1,20,000 went out with none. Ask: model, tool, policy or architecture? Take a show of hands for each; most rooms vote "model". Do not reveal yet. The reveal on the next slide: the judgement was right; the failure is that nothing independent stood between that judgement and the ledger. It is an architecture failure.</aside>
+<p id="47ad380d" style="box-sizing:border-box;position:absolute;width:749px;font-family:Inter, Arial, sans-serif;font-size:28px;line-height:1.35;color:#4a5568;top:758px;left:1011px"><b>Revisiting the Question:</b><br>Can we keep this credit agent? What may it do alone?</p>
+<aside>Cold open. "Here is the incident you were called in for." Show trace T1 in the notebook alongside. Walk the left card: the model read the notes, excluded the maintenance window, computed 99.10% over October's 44,640 minutes (31 × 1,440), picked the 25% tier, ₹1,20,000. All correct, and it called the tool successfully. Then the right card: the policy allowed ₹25,000 without approval; ₹1,20,000 went out with none. Ask: model, tool, policy or architecture? Take a show of hands for each; most rooms vote "model". Do not reveal yet. The reveal on the next slide: the judgement was right; the failure is that nothing independent stood between that judgement and the ledger. It is an architecture failure.</aside>
 </section>

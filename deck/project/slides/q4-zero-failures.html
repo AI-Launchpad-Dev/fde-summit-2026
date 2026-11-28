@@ -1,16 +1,28 @@
 <section id="q4-zero-failures" class="dark">
 <p class="eyebrow">Q4 · ZERO FAILURES IS NOT ZERO RISK</p>
 <h2>How much authority does a clean record buy?</h2>
-<table class="t">
-<tr class="head"><th style="width:22%">Scenarios, 0 failed</th><th style="width:24%">Rule of three (3/n)</th><th style="width:24%">Exact 95% bound</th><th style="width:30%">Auto limit it supports</th></tr>
+<div style="display:grid; grid-template-columns:600px 1fr; column-gap:48px; align-items:start">
+<div class="card" style="padding:28px 32px; gap:14px">
+<p class="k">0 FAILURES IN n SCENARIOS</p>
+<p style="font-size:26px; color:#C9D3E3">One-sided exact Clopper–Pearson bound:</p>
+<p style="font-family:'Inter', Arial, sans-serif; font-size:56px; font-weight:600; line-height:1.2; color:#F7F5F0"><i>p</i><sub style="font-size:30px">U</sub> = 1 − <i>α^(</i><sup style="font-size:32px">1/<i>n)</i></sup></p>
+<p style="font-size:26px; color:#C9D3E3"><i>α</i> = 0.05 for one-sided 95% confidence</p>
+<p style="display:flex; align-items:center; gap:16px; font-family:'Inter', Arial, sans-serif; font-size:44px; font-weight:600; color:#E0A526"><span><i>p</i><sub style="font-size:26px">U</sub> ≈</span><span style="display:inline-flex; flex-direction:column; align-items:center; line-height:1.1"><span style="border-bottom:3px solid #E0A526; padding:0 8px">3</span><span><i>n</i></span></span><span style="font-family:'Inter', Arial, sans-serif; font-size:26px; font-weight:400; color:#C9D3E3">rule of three</span></p>
+<p style="font-size:24px; color:#F7F5F0; border-top:2px solid #2C3F6B; padding-top:12px"><b>n = 60:</b> 1 − 0.05<sup>1/60</sup> = 4.87% ≈ 3/60 = 5%</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:40px">
+<table class="t" style="font-size:26px">
+<tr class="head"><th style="width:20%">n, 0 failed</th><th style="width:22%">3/n</th><th style="width:26%">Exact 95% bound</th><th style="width:32%">Auto limit it supports</th></tr>
 <tr><td>10</td><td>30.0%</td><td>25.9%</td><td>₹0</td></tr>
 <tr><td>30</td><td>10.0%</td><td>9.5%</td><td>₹11,000</td></tr>
 <tr><td>60</td><td>5.0%</td><td>4.9%</td><td>₹34,500</td></tr>
 <tr><td>120</td><td>2.5%</td><td>2.5%</td><td>₹1,05,000</td></tr>
 <tr><td>300</td><td>1.0%</td><td>1.0%</td><td>₹2,00,000 (cap)</td></tr>
 </table>
-<p class="statement" style="font-size:56px; color:#E0A526">More evidence buys more authority.</p>
-<p class="small">With 0 failures: p_U = 1 − 0.05^(1/n) ≈ 3/n, the rule of three. Assumes independent, representative scenarios: fifty reruns of one ticket are not fifty tickets.</p>
+<p class="statement" style="font-size:52px; color:#E0A526">More evidence buys more authority.</p>
+<p class="small">Assumes independent, representative scenarios: fifty reruns of one ticket are not fifty tickets.</p>
+</div>
+</div>
 <div class="footer"><p>evidence_table() · recovery 40%, ₹5,000 overhead per wrong credit, human error 1%</p><div class="pg"></div></div>
-<aside>Ask before revealing the right-hand column: "We tested 60 tickets and the agent got every one right. What is its failure rate?" Most say zero. The observed rate is zero; the underlying rate is not established. The one-sided exact (Clopper–Pearson) 95% bound with zero failures is 1 − 0.05^(1/n): 4.87% at n = 60, which the rule of three approximates as 3/n = 5%. That bound, with the costs, supports ₹34,500. Then: where did v1's ₹25,000 come from? Nobody knows. Be precise if a statistician asks: a 95% bound does not mean a 95% probability that the true rate is below it; it means the procedure covers the true rate in at least 95% of repeated samples under the sampling assumptions. And why exact Clopper–Pearson rather than Wilson or Bayesian: it is conservative and easy to explain at small n; choosing an estimator never removes the need for representative sampling.</aside>
+<aside>Ask before revealing the right-hand column: "If an agent passes all 60 scenarios, what is its failure rate?" Most say zero. The observed rate is zero; that does not establish that the underlying failure probability is zero. Walk the formula on the left. With zero failures in n independent scenarios, the one-sided exact (Clopper–Pearson) upper bound is p_U = 1 − α^(1/n). At one-sided 95% confidence, α = 0.05. For n = 60 that is 1 − 0.05^(1/60) = 4.87%. The rule of three gives the quick approximation 3/n: 3/60 = 5%. Then the table: the bound shrinks as n grows, and with the costs it supports a larger autonomous limit, ₹34,500 at n = 60. Where did v1's ₹25,000 come from? Nobody knows. Be precise if a statistician asks: a 95% bound does not mean a 95% probability that the true rate is below it; it means the procedure covers the true rate in at least 95% of repeated samples under the sampling assumptions. And why exact Clopper–Pearson rather than Wilson or Bayesian: it is conservative and easy to explain at small n; choosing an estimator never removes the need for representative sampling.</aside>
 </section>

@@ -1,4 +1,4 @@
-<section id="q5-ci" class="alt">
+<section id="q5-ci" class="alt" style="gap:24px">
 <p class="eyebrow">Q5 · THE CHANGE GATE IN CI</p>
 <h2>A teammate “simplifies” the policy back to ₹25,000. Merge it?</h2>
 <div class="row" style="align-items:stretch">
@@ -8,6 +8,7 @@
 <p class="v" style="color:#14213D"><span class="mono" style="color:#B03A2E"><b>BLOCK</b></span> cand-B: policy grants ₹25,000; evidence supports ₹16,500</p>
 <p class="mono" style="font-size:24px; color:#4A5568">release_gate.py → exit 1 · a control only once branch protection requires the check</p></div>
 </div>
+<p class="small">The gate re-runs whenever the model, prompt, tools, policy or evidence configuration changes.</p>
 <p class="statement" style="font-size:60px">Granted authority may never exceed the authority the evidence supports.</p>
 <div class="footer"><p>.github/workflows/release-gate.yml</p><div class="pg"></div></div>
 <aside>The provocative one. On the development suite, a static ₹25,000 cost nothing and bought 20 points of yield. Why block it? Because the suite is a sample: 1 failure in 60 held-out scenarios bounds the true failure rate at 7.7%, and at that rate the economics support only ₹16,500. The suite result is not the population. Granted ≤ supported is the rule; the CI implementation is just where it runs. The gate should run whenever the model, prompt, tool implementation, policy or evidence configuration changes. One operational caveat: a failing GitHub Action blocks a merge only if branch protection requires that check and bypasses are controlled; the workflow file alone enforces nothing.</aside>

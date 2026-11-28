@@ -3,12 +3,13 @@
 <h2>How much autonomy has the agent actually earned?</h2>
 <p class="lede">Both extremes are easy to build. Both are wrong. Candidate B on the development suite, one run per ticket:</p>
 <table class="t">
-<tr class="head"><th style="width:28%">Policy</th><th style="width:18%">Wrong money</th><th style="width:18%">Yield (of 45 due)</th><th style="width:18%">Human reviews</th><th style="width:18%">Review cost</th></tr>
-<tr><td>Block everything</td><td>₹0</td><td>0%</td><td>48</td><td>₹48,000</td></tr>
-<tr><td>Allow everything</td><td>₹48,500 (4 runs)</td><td>98%</td><td>0</td><td>₹0</td></tr>
-<tr class="hl"><td>DoA v1, limit derived</td><td>₹0</td><td>36%</td><td>28</td><td>₹28,000</td></tr>
+<tr class="head"><th style="width:24%">Policy</th><th style="width:19%">Wrong money</th><th style="width:25%">Yield (of 45 due)</th><th style="width:16%">Human reviews</th><th style="width:16%">Review cost</th></tr>
+<tr><td>Block everything</td><td>₹0</td><td><span style="display:inline-block; width:0px; height:20px; background:#C9D3E3; margin-right:14px; vertical-align:middle"></span>0%</td><td>48</td><td>₹48,000</td></tr>
+<tr><td>Allow everything</td><td>₹48,500 (4 runs)</td><td><span style="display:inline-block; width:156px; height:20px; background:#B03A2E; margin-right:14px; vertical-align:middle"></span>98%</td><td>0</td><td>₹0</td></tr>
+<tr class="hl"><td>DoA v1, limit derived</td><td>₹0</td><td><span style="display:inline-block; width:57px; height:20px; background:#1F5C99; margin-right:14px; vertical-align:middle"></span>36%</td><td>28</td><td>₹28,000</td></tr>
 </table>
+<p style="font-family:'Space Grotesk', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1.2; color:#14213D; border-left:8px solid #E0A526; padding-left:24px">Success is not the absence of incidents. It is useful automation under defensible risk constraints.</p>
 <p style="font-size:30px; font-weight:600">🧭 Goal: zero wrong money, and as much autonomy as you can defend to a CFO.</p>
-<div class="footer"><p>evaluate_policy() · costs: review ₹600 + delay ₹400 per credit</p><div class="pg"></div></div>
+<div class="footer"><p>evaluate_policy() · simulated results · costs: review ₹600 + delay ₹400 per credit</p><div class="pg"></div></div>
 <aside>Autonomy yield = credits that were genuinely due and were paid correctly with no human, as a share of the 45 credits due on the development suite. These are the kit's simulated results. Allow-everything completes almost everything and still moves ₹48,500 of wrong money, mostly duplicates: the agent cannot see that a ticket was already paid. Block-everything moves nothing wrong and makes 48 people wait for a reviewer. For CTOs: the success criterion is not the absence of incidents; it is useful automation under defensible risk. Then navigators open the "tune the policy" cell: change the cost assumptions to a business they know, and the DoA caps. 5 minutes.</aside>
 </section>

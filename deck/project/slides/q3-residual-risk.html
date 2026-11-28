@@ -1,0 +1,40 @@
+<section id="q3-residual-risk">
+<p class="eyebrow">Q3 · INVARIANT OR EVALUATION?</p>
+<h2>What can the PEP verify on its own at runtime?</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr; column-gap:64px; align-items:start">
+<div style="display:flex; flex-direction:column; gap:20px">
+<table class="t" style="font-size:24px">
+<tr class="head"><th style="width:38%">Property</th><th style="width:62%">Runtime verification</th></tr>
+<tr><td>Correct account</td><td>Can be checked against trusted identity and authorisation data</td></tr>
+<tr><td>Duplicate credit</td><td>Can be checked using transaction state</td></tr>
+<tr><td>Mandatory ceiling</td><td>Can be calculated and enforced</td></tr>
+<tr class="hl"><td>True entitlement from ambiguous outage notes</td><td>Requires trustworthy interpretation or additional evidence</td></tr>
+</table>
+<p style="font-size:24px; line-height:1.3; color:#4A5568"><b style="color:#14213D">Invariant:</b> a property that must always hold within the system’s defined assumptions.<br><b style="color:#14213D">Evaluation:</b> measures performance against an acceptance criterion.</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:16px">
+<div style="position:relative; width:800px; height:300px">
+<svg width="800" height="300" viewBox="0 0 800 300" style="position:absolute; left:0; top:0">
+<rect x="0" y="140" width="330" height="48" fill="#C9D3E3"/>
+<rect x="330" y="140" width="250" height="48" fill="#F3D58C"/>
+<rect x="580" y="140" width="220" height="48" fill="#B03A2E"/>
+<path d="M332 118 V96 H578 V118" fill="none" stroke="#14213D" stroke-width="3"/>
+<path d="M455 96 V82" fill="none" stroke="#14213D" stroke-width="3"/>
+<line x1="330" y1="124" x2="330" y2="204" stroke="#1F5C99" stroke-width="6"/>
+<line x1="580" y1="124" x2="580" y2="204" stroke="#B03A2E" stroke-width="6"/>
+<line x1="2" y1="132" x2="2" y2="196" stroke="#14213D" stroke-width="3"/>
+</svg>
+<p style="position:absolute; left:455px; top:34px; transform:translateX(-50%); white-space:nowrap; font-size:24px; font-weight:600; color:#8A5A00">Residual judgement risk</p>
+<p style="position:absolute; left:690px; top:147px; transform:translateX(-50%); font-family:'JetBrains Mono', monospace; font-size:26px; font-weight:600; letter-spacing:2px; color:#FFFFFF">DENY</p>
+<p style="position:absolute; left:0px; top:212px; font-size:24px; font-weight:600; color:#14213D">₹0</p>
+<p style="position:absolute; left:330px; top:212px; transform:translateX(-50%); white-space:nowrap; font-size:24px; font-weight:600; color:#1F5C99">True entitlement</p>
+<p style="position:absolute; left:580px; top:212px; transform:translateX(-50%); white-space:nowrap; font-size:24px; font-weight:600; color:#B03A2E">Enforceable ceiling</p>
+<p style="position:absolute; right:0px; top:262px; font-size:24px; font-style:italic; color:#4A5568">Conceptual illustration · not to scale</p>
+</div>
+<p style="font-size:24px; line-height:1.3; color:#4A5568">The PEP can enforce a ceiling calculated using all potentially eligible downtime minutes. It may not independently know which free-text outage notes genuinely qualify. The gap between the two is residual semantic risk.</p>
+</div>
+</div>
+<p class="statement" style="font-size:48px">Rules bound the blast radius.<br>Evidence governs the judgement inside the bound.</p>
+<div class="footer"><p>This is why neither deterministic policy nor AI evaluations alone are sufficient.</p><div class="pg"></div></div>
+<aside>The distinction that makes the rest of the hour work. Three of the four properties can be verified at runtime from trusted data: the account against identity and authorisation records, a duplicate against transaction state, the ceiling by calculation. Those are invariants: they must always hold within the system's defined assumptions, so the PEP enforces them and denies anything that breaks them. The fourth is different. Whether a free-text outage note genuinely counts towards downtime needs interpretation or more evidence, and at runtime nobody hands you the right answer. So the PEP computes the ceiling as if every potentially eligible minute counted, and denies anything above it. Walk the bar: the true entitlement sits somewhere below that ceiling. Any credit between the two passes every rule and can still be wrong. That band is residual semantic risk. The rules bound how bad it can get; only evidence, an evaluation against labelled truth, tells you how often the agent lands in it. That is why neither deterministic policy nor evaluations alone are sufficient. Bridge to Q4: so how much of that residual risk are we willing to automate, and up to what amount?</aside>
+</section>

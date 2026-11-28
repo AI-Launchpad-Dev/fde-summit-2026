@@ -1,24 +1,39 @@
 {
   "v": 5,
+  "attachments": {},
+  "cover": "cover",
   "createdOnFiles": {
-    "v": 1,
-    "at": "2026-11-27T23:24:29Z"
+    "at": "2026-11-27T23:24:29Z",
+    "v": 1
   },
-  "lists": "css",
+  "designSystems": [],
+  "faces": {
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+    },
+    "jetbrains-mono": {
+      "family": "JetBrains Mono",
+      "href": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap"
+    },
+    "space-grotesk": {
+      "family": "Space Grotesk",
+      "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+    }
+  },
   "format": {
-    "v": 1,
     "shared": [
       "project/deck.css"
-    ]
+    ],
+    "v": 1
   },
-  "title": "Evidence Before Autonomy: Gating Enterprise Agents in Production",
-  "cover": "cover",
+  "lists": "css",
   "order": [
     "cover",
     "big-picture",
+    "how-we-work",
     "the-setting",
     "the-contract",
-    "how-we-work",
     "q1-incident",
     "q1-prompt",
     "q2-architecture",
@@ -28,6 +43,7 @@
     "q3-forensics",
     "q3-evidence-kinds",
     "q3-invariant-or-eval",
+    "q3-residual-risk",
     "q4-extremes",
     "q4-three-tests",
     "q4-derive",
@@ -75,19 +91,5 @@
       "start": "appx-stack"
     }
   },
-  "faces": {
-    "space-grotesk": {
-      "family": "Space Grotesk",
-      "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
-    },
-    "inter": {
-      "family": "Inter",
-      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
-    },
-    "jetbrains-mono": {
-      "family": "JetBrains Mono",
-      "href": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap"
-    }
-  },
-  "designSystems": []
+  "title": "Evidence Before Autonomy: Gating Enterprise Agents in Production"
 }

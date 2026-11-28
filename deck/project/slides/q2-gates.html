@@ -1,12 +1,13 @@
 <section id="q2-gates" class="alt">
 <p class="eyebrow">Q2 · THREE GATES, THREE QUESTIONS</p>
-<h2>Before, during and after: each gate answers a different question.</h2>
+<h2>Why separate these responsibilities?</h2>
+<p style="font-size:36px; font-weight:600; line-height:1.25; color:#4A5568">Before, during and after: each gate answers a different question.</p>
 <div class="row" style="align-items:stretch">
 <div class="card rise" style="--i:0"><p class="k">RELEASE GATE · BEFORE</p><h3>Is this version good enough to deploy?</h3><p class="v">Held-out acceptance suite in CI, on every change to model, prompt, tools or policy.</p><p class="v"><i>Monday: the new version passes.</i></p></div>
 <div class="card rise" style="--i:1"><p class="k">RUNTIME GATE · DURING</p><h3>Is this action allowed, right now?</h3><p class="v">The PEP, on every proposal: current account, current exposure, exact approval.</p><p class="v"><i>Tuesday: a ₹5,00,000 “CFO-approved” ticket.</i></p></div>
 <div class="card rise" style="--i:2"><p class="k">OPERATIONAL GATE · AFTER</p><h3>Should it keep this authority?</h3><p class="v">Audited samples, a rolling bound on failure, demotion, a kill switch.</p><p class="v"><i>Friday: a new contract format confuses it.</i></p></div>
 </div>
-<p class="lede">Most teams build only the first. v1 passed its tests; nothing checked the transaction.</p>
-<div class="footer"><p>Evidence Before Autonomy · FDE Summit 2026</p><div class="pg"></div></div>
+<p style="font-family:'Space Grotesk', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1.2; color:#14213D; border-left:8px solid #E0A526; padding-left:24px">An enterprise needs all three because each operates at a different timescale.</p>
+<div class="footer"><p style="min-width:0;width:1370px;flex:0 0 auto;box-sizing:border-box">Most teams build only the first. v1 passed its tests; nothing checked the transaction and nothing watched it afterwards</p><div class="pg"></div></div>
 <aside>Each gate works on a different timescale. The release gate judges a version; the runtime gate judges one proposed action; the operational gate judges whether the deployed system should keep the authority it has. Read the three italic lines as one story: the same agent can pass its held-out suite on Monday, meet a suspicious transaction on Tuesday and start misreading a new contract format on Friday. Three events, three mechanisms. A GitHub approval cannot decide whether a particular refund today is authorised; a runtime check cannot tell you whether a new prompt is better; neither tells you when a deployed agent has started to drift. Evaluations are only one part of production reliability. All three gates share one thing: evidence.</aside>
 </section>

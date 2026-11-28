@@ -16,7 +16,7 @@ dependencies = [
 dev = ["pytest>=8.0"]                 # run the tests
 jupyter = ["jupyterlab>=4.0"]         # only if you want Jupyter in the browser (VS Code does not need it)
 live = ["google-genai>=1.30"]         # only to record real agent runs with a Gemini key
-pdf = ["playwright>=1.45", "pypdf>=4.0"]  # only to re-export the slide PDF
+pdf = ["playwright>=1.45", "pypdf>=4.0", "python-pptx>=1.0"]  # only to re-export the slide PDF and PowerPoint
 
 [tool.uv]
 package = false                       # notebooks and scripts import evidence_gate from the repo root

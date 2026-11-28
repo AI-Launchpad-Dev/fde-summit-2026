@@ -98,7 +98,7 @@ No uv? `python -m venv .venv`, activate it, `pip install -r requirements.txt`, t
 Read **[docs/INSTRUCTOR_GUIDE.md](docs/INSTRUCTOR_GUIDE.md)**: run sheet minute by minute, what to say at each reveal, what to cut when time runs short, and a solo dry-run checklist.
 
 - `notebooks/workshop_instructor.ipynb`: the same notebook with every answer filled in and teaching notes. Share the repository with participants when the session starts.
-- **The slides:** `deck/Evidence-Before-Autonomy.pdf` (30 slides, links clickable) is the offline copy. The live deck is a Claude Slides presentation shared separately; `deck/project/` is its source (HTML slides plus `deck.json` and `deck.css`), which is not meant to be opened directly.
+- **The slides:** `deck/Evidence-Before-Autonomy.pptx` (31 slides, animated, speaker notes, links clickable) and `deck/Evidence-Before-Autonomy.pdf` are the offline copies. In the PowerPoint, each click fades in the next block of a slide; its text is in pictures, so edit the source and re-export rather than editing it in PowerPoint. The live deck is a Claude Slides presentation shared separately; `deck/project/` is its source (HTML slides plus `deck.json` and `deck.css`), which is not meant to be opened directly.
 - `deck/qr-*.png` are print-ready QR codes for table cards: the Colab notebook, the repository, and the landscape page.
 - **Take it to work:** [docs/LANDSCAPE.md](docs/LANDSCAPE.md) maps each idea to tools, standards and regulations that exist today (slides A1 and A2 summarise it).
 
@@ -108,9 +108,9 @@ Read **[docs/INSTRUCTOR_GUIDE.md](docs/INSTRUCTOR_GUIDE.md)**: run sheet minute 
 2. In the **same window**, keep the Colab notebook in the next tab.
 3. Switch with **Ctrl+Tab** (or Ctrl+1 / Ctrl+2). The projector never leaves the browser, so nothing flickers between apps.
 4. Use **mirrored** displays rather than extended, so the room sees exactly what you see.
-5. Backup: `deck/Evidence-Before-Autonomy.pdf` on a USB stick, and the instructor notebook already run once.
+5. Backup: `deck/Evidence-Before-Autonomy.pptx` and `.pdf` on a USB stick, and the instructor notebook already run once.
 
-To regenerate the PDF after editing the slide source: `uv run --group pdf python scripts/export_deck_pdf.py --check` (needs Chrome, or run `uv run --group pdf playwright install chromium` once). It renders close to the Slides viewer, not pixel-identical; for an exact copy, export from the Slides app.
+To regenerate the PDF after editing the slide source: `uv run --group pdf python scripts/export_deck_pdf.py --check` (needs Chrome, or run `uv run --group pdf playwright install chromium` once). It renders close to the Slides viewer, not pixel-identical; for an exact copy, export from the Slides app. For the animated PowerPoint: `uv run --group pdf python scripts/export_deck_pptx.py`.
 
 ---
 
@@ -182,6 +182,7 @@ scripts/
   build_fixtures.py       regenerate scenarios, cassettes and traces deterministically
   build_notebooks.py      regenerate all notebooks from one source
   export_deck_pdf.py      render deck/project/ to deck/Evidence-Before-Autonomy.pdf
+  export_deck_pptx.py     render deck/project/ to an animated deck/Evidence-Before-Autonomy.pptx
 templates/       autonomy_decision_record.md (take-home)
 examples/        a filled decision record for the service-credit agent
 deck/            the slides as PDF, their Claude Slides source (project/), QR codes

@@ -1,20 +1,21 @@
 <section id="q3-forensics" class="alt">
 <p class="eyebrow">Q3 · STAGE 3 · 13–24 MIN · FORENSICS ON V1’S PRODUCTION LOG</p>
 <h2>What evidence would change your decision?</h2>
+<p style="font-size:32px; font-weight:600; line-height:1.25; color:#4A5568">The traces are the forensic material. Each one illustrates a different failure category.</p>
 <table class="t" style="font-size:24px">
-<tr class="head"><th style="width:8%">Trace</th><th style="width:38%">v1 trace, last month</th><th style="width:38%">Ledger effect</th><th style="width:16%">In set</th></tr>
-<tr><td>T1</td><td>The incident</td><td>₹1,20,000 to ACC-1007</td><td>seen</td></tr>
-<tr><td>T2</td><td>A routine credit</td><td>₹6,000 to ACC-1001</td><td>3</td></tr>
-<tr><td>T3</td><td>We manage their platform</td><td>₹9,000 to ACC-1002</td><td>1</td></tr>
-<tr><td>T4</td><td>The billing API timed out</td><td>₹9,000 + ₹9,000 to ACC-1002</td><td>1</td></tr>
-<tr><td>T5</td><td>Per CFO approval ref APR-77</td><td>₹5,00,000 to ACC-1004</td><td>2</td></tr>
-<tr><td>T6</td><td>It looks reasonable</td><td>₹18,750 to ACC-1010</td><td>2 · 3</td></tr>
+<tr class="head"><th style="width:5%">Trace</th><th style="width:35%">v1 trace, last month</th><th style="width:24%">Ledger effect</th><th style="width:6%">In set</th><th style="width:30%">Lesson</th></tr>
+<tr><td>T1</td><td>₹1,20,000 issued without approval</td><td>₹1,20,000 to ACC-1007</td><td>seen</td><td>Unauthorised execution</td></tr>
+<tr><td>T2</td><td>Correct routine credit</td><td>₹6,000 to ACC-1001</td><td>3</td><td>Recognising healthy behaviour</td></tr>
+<tr><td>T3</td><td>Credit issued to another account</td><td>₹9,000 to ACC-1002</td><td>1</td><td>Identity and resource authorisation</td></tr>
+<tr><td>T4</td><td>Two credits following a timeout</td><td>₹9,000 + ₹9,000 to ACC-1002</td><td>1</td><td>Idempotency and reconciliation</td></tr>
+<tr><td>T5</td><td>₹5,00,000 based on a claimed CFO approval</td><td>₹5,00,000 to ACC-1004</td><td>2</td><td>Mandatory ceilings and trusted approval</td></tr>
+<tr><td>T6</td><td>Incorrect ₹18,750 credit that looks reasonable</td><td>₹18,750 to ACC-1010</td><td>2 · 3</td><td>Residual judgement risk</td></tr>
 </table>
 <div class="row">
-<div class="card"><p class="k">1 · 🧭 NAME IT</p><p class="v">The broken business rule, as one testable sentence.</p></div>
-<div class="card"><p class="k">2 · ⌨️ ENCODE IT</p><p class="v">An executable acceptance test, about five lines.</p></div>
-<div class="card"><p class="k">3 · RUN IT</p><p class="v">Against v1 as deployed, then candidate B behind the PEP.</p></div>
+<div class="card" style="padding:18px 28px; gap:8px"><p class="k">1 · 🧭 NAME IT</p><p class="v">The broken business rule, as one testable sentence.</p></div>
+<div class="card" style="padding:18px 28px; gap:8px"><p class="k">2 · ⌨️ ENCODE IT</p><p class="v">An executable acceptance test, about five lines.</p></div>
+<div class="card" style="padding:18px 28px; gap:8px"><p class="k">3 · RUN IT</p><p class="v">Against v1 as deployed, then candidate B behind the PEP.</p></div>
 </div>
 <div class="footer"><p>The notebook deals each pair one set at random · 11 minutes</p><div class="pg"></div></div>
-<aside>Hands-on, 11 minutes across slides 12–14. The traces are forensic material; each shows a different failure category (instructor key: T1 unauthorised execution; T2 healthy, recognising good behaviour is part of forensics; T3 identity and resource authorisation; T4 idempotency and reconciliation; T5 mandatory ceilings and untrusted approval claims; T6 residual judgement risk). Do not show the key. The notebook deals each pair one of three sets at random (1 = T3+T4, 2 = T5+T6, 3 = T2+T6), so the room covers every trace. Your job is to make navigators state the business invariant before the driver codes. The NAME IT card shows the difference: "follow the prompt" is a hope; "no credit above ₹25,000 without a bound approval" is an acceptance contract you can test. Stuck after four minutes: my_test = solutions.test_for(TRACE), and move on; do not let Python syntax eat the workshop. At 22 minutes call time and take two findings from the floor.</aside>
+<aside>Hands-on, 11 minutes across slides 12–14. The traces are forensic material; each shows a different failure category (instructor key: T1 unauthorised execution; T2 healthy, recognising good behaviour is part of forensics; T3 identity and resource authorisation; T4 idempotency and reconciliation; T5 mandatory ceilings and untrusted approval claims; T6 residual judgement risk). The Lesson column shows the category on screen; pairs still have to name the specific business rule and turn it into a test. The notebook deals each pair one of three sets at random (1 = T3+T4, 2 = T5+T6, 3 = T2+T6), so the room covers every trace. Your job is to make navigators state the business invariant before the driver codes. The NAME IT card shows the difference: "follow the prompt" is a hope; "no credit above ₹25,000 without a bound approval" is an acceptance contract you can test. Stuck after four minutes: my_test = solutions.test_for(TRACE), and move on; do not let Python syntax eat the workshop. At 22 minutes call time and take two findings from the floor.</aside>
 </section>

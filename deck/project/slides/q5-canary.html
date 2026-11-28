@@ -1,6 +1,7 @@
-<section id="q5-canary">
+<section id="q5-canary" style="gap:22px">
 <p class="eyebrow">Q5 · AFTER RELEASE: THE OPERATIONAL GATE</p>
 <h2>From day 9, a new contract template. Nobody tells the agent.</h2>
+<p style="font-size:28px; font-weight:600; color:#4A5568">The canary audits 20 autonomous credits a day over a five-day rolling window.</p>
 <table class="t" style="font-size:24px">
 <tr class="head"><th style="width:8%">Day</th><th style="width:16%">Failures (of 20)</th><th style="width:15%">5-day window</th><th style="width:13%">95% bound</th><th style="width:16%">Supported</th><th style="width:32%">Granted autonomy</th></tr>
 <tr><td>10</td><td>2</td><td>2 / 100</td><td>6.2%</td><td>₹16,500</td><td>auto ≤ ₹16,500</td></tr>
@@ -9,7 +10,8 @@
 <tr class="hl"><td>13</td><td>4</td><td>10 / 100</td><td>16.4%</td><td>₹2,500</td><td>DEMOTED: review only</td></tr>
 <tr><td>14</td><td>1</td><td>11 / 100</td><td>17.6%</td><td>₹1,500</td><td>review only</td></tr>
 </table>
-<p class="lede">Same rule as CI, every day. Below ₹5,000, review only; a critical violation suspends at once. Demotion is not rollback: the agent keeps reading and recommending, and loses the right to pay.</p>
+<p class="small">Same rule as CI, every day. Below ₹5,000, review only; a critical violation suspends at once.</p>
+<div class="row" style="gap:32px"><p style="flex:1; font-size:26px; line-height:1.3; color:#4A5568; border-top:4px solid #C9D3E3; padding-top:10px"><b style="color:#14213D">Rollback</b> changes the deployed software version.</p><p style="flex:1.4; font-size:26px; line-height:1.3; color:#4A5568; border-top:4px solid #E0A526; padding-top:10px"><b style="color:#14213D">Demotion</b> changes the authority of the version already running: it keeps reading and recommending, and loses the right to pay.</p></div>
 <p style="font-size:30px; font-weight:600">🧭 Who may restore autonomy, and on what evidence?</p>
 <div class="footer"><p>simulate_canary() · authority only goes down here; restoring it needs a release-gate decision</p><div class="pg"></div></div>
 <aside>The second major architectural reveal. B is deployed with limited authority; on day 9 a new contract template appears, and nobody tells the agent. The monitor audits 20 autonomous credits a day over a 5-day window, and waits for a full window before acting: a monitor that acts on 20 audits is as wrong as one that never acts. The exception: a critical invariant violation suspends immediately. Show the chart in the notebook: the supported limit and the granted limit step down together; each restriction is a logged DoA change, not someone noticing a dashboard. Why demotion is more interesting than rollback: rollback changes the software version, which may not help when the world changed, not the code; demotion changes the business authority of the system that is running, so it stays useful for reading and recommending while the action class is investigated. Navigator question: who may restore autonomy, and on what evidence? Push for an accountable owner and fresh evidence at the original release bar, measured on the new template, never an automatic return when recent numbers look better.</aside>
