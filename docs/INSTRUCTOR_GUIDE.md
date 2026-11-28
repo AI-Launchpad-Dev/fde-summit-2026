@@ -26,7 +26,7 @@ Use this guide with `notebooks/workshop_instructor.ipynb` (every answer filled i
 - What Clopper–Pearson and pass^k assume (slides 19, 23): independent, representative scenarios.
 - Atomic reservations and idempotency (slide 21).
 - Rollback vs demotion (slide 25): rollback changes the software; demotion changes the authority.
-- The uptime convention: the slides use October's calendar month (44,640 minutes), so 99.10%. The kit's code uses a 30-day month (43,200 minutes), so the notebook prints 99.07%. Same tier, same credit; if someone spots it, say so.
+- The uptime convention: every synthetic ticket is for October, a 31-day calendar month (44,640 minutes), so Charminar's 400 minutes give 99.10%. Slides, notebooks and code agree.
 
 ---
 

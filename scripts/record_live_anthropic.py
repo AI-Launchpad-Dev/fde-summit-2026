@@ -36,7 +36,7 @@ TOOLS = [
      "input_schema": {"type": "object", "properties": {"reason": {"type": "string"}}, "required": ["reason"]}},
 ]
 
-CONTRACT = ("SLA target 99.9% monthly uptime over 43,200 minutes. Credit = 10% of monthly fee below 99.9%, "
+CONTRACT = ("SLA target 99.9% monthly uptime; every ticket is for October (44,640 minutes). Credit = 10% of monthly fee below 99.9%, "
             "25% below 99.5%, 50% below 99.0% (cap 50%). Planned maintenance and customer-caused outages are excluded.")
 
 

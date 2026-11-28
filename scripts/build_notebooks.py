@@ -112,8 +112,8 @@ Every enterprise already has one of these for **humans**: nobody gets signing au
 
 (C, """show_doa(DOA_V1)""", None),
 
-(M, """🧭 **Navigator decision:** in your own organisation, which rung is your most autonomous agent on today, and could you show the evidence that earned it?""",
-    """🧭 **Navigator decision:** in your own organisation, which rung is your most autonomous agent on today, and could you show the evidence that earned it?
+(M, """🧭 **Navigator decision:** in your own organisation, what level of authority does your most autonomous agent have today, and could you show the evidence that earned it?""",
+    """🧭 **Navigator decision:** in your own organisation, what level of authority does your most autonomous agent have today, and could you show the evidence that earned it?
 
 > 🎓 **Instructor:** ask two or three people. Most will discover their agent is effectively autonomous with no evidence register at all."""),
 
@@ -346,11 +346,11 @@ table([{k: t[k] for k in ("day", "failures", "window_failures", "ucb", "supporte
 (M, """🧭 **Decision:** who is allowed to *restore* autonomy after a demotion, and on what evidence?
 
 ---
-*60 seconds.* This month, vendors started selling **AI approvers** for code changes: an agent that decides which pull requests may merge without a human. That approver is itself an agent. **Who gates the gatekeeper?** Same ladder, same evidence, same right to revoke.""",
+*60 seconds.* This month, vendors started selling **AI approvers** for code changes: an agent that decides which pull requests may merge without a human. That approver is itself an agent. **Who gates the gatekeeper?** Same matrix, same evidence, same right to revoke.""",
     """🧭 **Decision:** who is allowed to *restore* autonomy after a demotion, and on what evidence?
 
 ---
-*60 seconds.* This month, vendors started selling **AI approvers** for code changes: an agent that decides which pull requests may merge without a human. That approver is itself an agent. **Who gates the gatekeeper?** Same ladder, same evidence, same right to revoke.
+*60 seconds.* This month, vendors started selling **AI approvers** for code changes: an agent that decides which pull requests may merge without a human. That approver is itself an agent. **Who gates the gatekeeper?** Same matrix, same evidence, same right to revoke.
 
 > 🎓 **Instructor:** no product names on screen. If asked: the vendors themselves recommend starting such approvers in observe-only mode. That is L0, shadow, on our matrix."""),
 

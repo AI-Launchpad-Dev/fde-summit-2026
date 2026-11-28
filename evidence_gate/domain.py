@@ -19,7 +19,7 @@ import random
 from dataclasses import dataclass, field, asdict
 from typing import List, Optional
 
-MINUTES_IN_MONTH = 30 * 24 * 60  # 43,200
+MINUTES_IN_MONTH = 31 * 24 * 60  # 44,640: every synthetic ticket is for October
 
 # Contractual credit schedule: (uptime strictly below this %, credit % of monthly fee)
 # Evaluated from the most severe band to the least severe.
